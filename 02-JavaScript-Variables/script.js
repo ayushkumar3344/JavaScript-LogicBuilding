@@ -65,19 +65,19 @@
 // ---------------------------------------------
 // -----------> JavaScript Relearn <-------------
 
-const accountId = 457394
-let accountEmail = "kumarayush54461@gmail.com"
-var accountPassword = "12345"
-accountCity = "Jaipur"
-let accountState;
+// const accountId = 457394
+// let accountEmail = "kumarayush54461@gmail.com"
+// var accountPassword = "12345"
+// accountCity = "Jaipur"
+// let accountState;
 
-// accountId = 455   <--- Not Allowed
-accountEmail = "ayush777@gmail.com"
-accountPassword = "667"
-accountCity = "Bengaluru"
+// // accountId = 455   <--- Not Allowed
+// accountEmail = "ayush777@gmail.com"
+// accountPassword = "667"
+// accountCity = "Bengaluru"
 
-console.log(accountId);
-console.table([accountId, accountEmail, accountPassword, accountCity, accountState]);
+// console.log(accountId);
+// console.table([accountId, accountEmail, accountPassword, accountCity, accountState]);
 
 
 // Variables Scopes in Javascript --->
