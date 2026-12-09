@@ -41,14 +41,24 @@
 // "55" => Number
 // "55cc" => NaN
 // true => 1 ; false => 0
+// "" => False
+// "Ayush" => True
+
+// ---------------------------------->
+
+// let isLoggedIn = 0;
+
+// let booleanResult = Boolean(isLoggedIn);
+// console.log(booleanResult);
 
 
 // ---------------------------------->
 
+let someNumber = 33;
+let stringNumber = String(someNumber);
 
-
-
-
+console.log(someNumber);
+console.log(typeof stringNumber);
 
 
 
