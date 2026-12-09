@@ -21,16 +21,29 @@
 // --> Non-Primitive DataTypes Are :
 
 // Object
+// Functions
+// Arrays
 
 
 
-console.log(typeof undefined);  //UndeFined.
-console.log(typeof null);  //Object.
+// console.log(typeof undefined);  //UndeFined.
+// console.log(typeof null);  //Object.
+
+// --------------------------------->
+
+// let score = "567cc";
+// let valueInNumber = Number(score);
+
+// console.log(typeof valueInNumber);
+// console.log(valueInNumber);
 
 
+// "55" => Number
+// "55cc" => NaN
+// true => 1 ; false => 0
 
 
-
+// ---------------------------------->
 
 
 
