@@ -332,7 +332,55 @@
 // ---------------------->
 
 
-// 1> length
+// length
+// const userName = "Keshav Mishra";
+
+// console.log(userName.length);
+// console.log(userName.toUpperCase());
+// console.log(userName.toLowerCase());
+
+
+// trim
+// let user = "                    Rahul Chaturvedi     ";
+// console.log(user);
+// console.log(user.trim());
+// console.log(user.trimStart());
+// console.log(user.trimEnd());
+
+
+// Searching Methods of String ->
+// let userEmail = "kumarayush8117@gmail.com";
+// console.log(userEmail.includes('ayush'));
+// console.log(userEmail.indexOf("g"));
+// console.log(userEmail.charAt(4));
+
+
+// let userName = "Vishu Thakur";
+// console.log(userName.startsWith('Vi'));
+// console.log(userName.endsWith('ur'));
+// console.log(userName.indexOf('h'));
+
+
+// Extracting And Splitting ->
+// const fullName = "Sourabh,Rahul,Shivam";
+// console.log(fullName.slice(0,7));
+// console.log(fullName.split(','));
+// console.log(fullName.at(-3));
+
+
+
+// Replace Words ->
+// const sentence = "hye Rakesh, hye";
+// console.log(sentence.replace('hye','Hello'));
+// console.log(sentence.replaceAll('hye','Hello'));
+
+
+// const id = "8";
+// console.log(id.padStart(3,"0"));
+// console.log(id.padEnd(3,"0"));
+
+
+
 
 
 

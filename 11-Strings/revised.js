@@ -1,6 +1,6 @@
 // Revise Strings in JavaScript :
 
-const fullName = "Ayush Kumar";
+// const fullName = "Ayush Kumar";
 const totalRepo = 60;
 
 // console.log(`Hye👋 My name is ${fullName} And my total GitHub Repository is ${totalRepo}`);
