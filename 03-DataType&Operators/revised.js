@@ -124,9 +124,7 @@ let gameCounter = 100;
 
 // #Strict Check Comparison Operator --->
 
-// console.log("2" === 2);
-
-// --> The (===) Help to check mathematics with his dataType - Strictly
+console.log("2" === 2);
 
 
 
