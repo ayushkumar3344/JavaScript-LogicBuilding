@@ -103,6 +103,27 @@ let gameCounter = 100;
 
 
 
+// ------------------------------------------------------------------
+// ************* Comparions od DataTypes in JavaScript **************
+
+// console.log(2 > 1);
+// console.log(2 >= 1);
+// console.log(2 < 1);
+// console.log(2 == 1);
+// console.log(2 != 1);
+
+// These all comparison expression give answer in Boolean Format <---
+
+// console.log("2" > 1);
+// console.log("02" > 1);
+
+// console.log(null > 0);
+// console.log(null == 0);
+// console.log(null >= 0);
+
+
+
+
 
 
 
