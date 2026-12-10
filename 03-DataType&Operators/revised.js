@@ -78,12 +78,28 @@ const negNum = -myNum;
 // console.log(2%3);
 
 
+let str1 = "Ayush"
+let str2 = " Kumar"
+
+const fullName = str1 + str2
+// console.table([fullName]);
+
+
+// console.log("1" + 2);
+// console.log(1 + "2");
+// console.log("1" + 2 + 2);
+// console.log(1 + 4 + "4");
+
+
+// console.log(+true);
+// console.log(+"");
 
 
 
-
-
-
+let gameCounter = 100;
+// gameCounter++
+// ++gameCounter
+// console.log(gameCounter);
 
 
 
