@@ -64,6 +64,120 @@
 // console.log(Number.parseInt(val));
 
 
+// --> Now I Understand The Deep Learning about ParseInt or ParseFloat in Detail.
+
+// console.log(Number.parseInt("34.56"));
+// console.log(Number.parseInt("29px"));
+// console.log(Number.parseInt("    39.93"));
+
+
+// console.log(Number.parseFloat("56.77"));
+// console.log(Number.parseFloat("82.82cm"));
+// console.log(Number.parseFloat("NaN"));
+// console.log(Number.parseFloat("45.2de"));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
