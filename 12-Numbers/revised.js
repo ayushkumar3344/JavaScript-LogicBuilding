@@ -16,6 +16,20 @@
 
 
 
+// ############# MATHS in JavaScript ###############
+// ------------------------------------------------>
+
+
+// console.log(Math);
+// console.log(Math.abs(-578));
+// console.log(Math.round(8.9));
+// console.log(Math.ceil(7.7));
+// console.log(Math.floor(6.2));
+// console.log(Math.min(4,7,2,3,8,3,6));
+// console.log(Math.max(4,7,2,3,8,3,6));
+
+
+
 
 
 
