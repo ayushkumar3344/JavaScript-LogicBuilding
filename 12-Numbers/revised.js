@@ -50,6 +50,18 @@
 // console.log(myMarks.toLocaleString('en-IN'));
 
 
+// const totalMarks = ayush;
+// // console.log(Number.isFinite(totalMarks));
+// // console.log(Number.isInteger(totalMarks));
+// console.log(Number.isNaN(totalMarks));
+
+
+// const val = 2746379;
+// console.log(Number.isFinite(val));
+// console.log(Number.isInteger(val));
+// console.log(Number.isNaN(val));
+// console.log(Number.isSafeInteger(val));
+// console.log(Number.parseInt(val));
 
 
 
