@@ -41,7 +41,16 @@
 
 
 
-// ---> Practice Number <---
+// ---> Numbers Static Methods <---
+
+// const myMarks = 100000;
+// console.log(myMarks.toString().includes('5'));
+// console.log(myMarks.toFixed(2));
+// console.log(myMarks.toPrecision(4));
+// console.log(myMarks.toLocaleString('en-IN'));
+
+
+
 
 
 
