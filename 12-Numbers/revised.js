@@ -29,9 +29,14 @@
 // console.log(Math.max(4,7,2,3,8,3,6));
 
 
+// --> Now i Discuss about Random Method of Maths in Deep Case Study Are As -->
+
+// console.log((Math.random() * 10) + 1);
 
 
-
+// const min = 10;
+// const max = 20;
+// console.log(Math.floor(Math.random() * (max - min + 1)) + min);
 
 
 
