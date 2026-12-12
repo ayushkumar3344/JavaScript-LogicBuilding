@@ -330,17 +330,58 @@
 
 
 
+// Problem Solving Practice Task _______ >
 
 
+// Level 1 – Beginner (1–7)
+
+// 1. Print the current date and time
+// Sol :
+// const currentDate = new Date();
+// console.log(currentDate);
+
+// 2. Print only the current year
+// Sol :
+// const currentDate = new Date();
+// console.log(currentDate.getFullYear());
+
+// 3. Print the current month as a full name
+// Sol :
+// let today = new Date();
+
+// let month = today.toLocaleString("en-IN", {
+//     month: "long"
+// });
+
+// console.log(month);
+
+// 4. Print today's date (1–31)
+// Sol :
+// let today = new Date();
+// console.log(today.getDate());
 
 
+// 5. Find the current day of the week
+// Sol :
+// let today = new Date();
+// const output = today.toLocaleString('en-IN',{
+//     weekday : "long"
+// })
+// console.log(`Today is ${output}`);
 
 
+// 6. Print current hours, minutes and seconds separately
+// Sol :
+// let today = new Date();
+// console.log(today.getHours());
+// console.log(today.getMinutes());
+// console.log(today.getSeconds());
 
 
-
-
-
+// 7. Create a custom date representing 15 August 2027
+// Sol :
+let today = new Date(2027,7,15);
+console.log(today);
 
 
 
