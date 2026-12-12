@@ -590,27 +590,63 @@
 // console.log(integerVal);
 
 
+// Task 11. Convert string into decimal
+// You have:
+// let value = "45.75kg";
+// Convert it into a decimal using parseFloat().
+
+// Sol :
+// let value = "45.75kg"
+// console.log(parseFloat(value));
+
+
+// Task 12. Convert string into decimal
+// You have:
+// let value = "45.75kg";
+// Convert it into a decimal using parseFloat().
+
+
+// Task 12. Check valid number
+// You have:
+// let num = "Hello";
+
+
+// - Convert it into a number.
+// - Check whether it is NaN.
+// - Print an appropriate message.
+
+// Sol : 
+// let num = "Hello";
+// const output = Number(num);
+// if(Number.isNaN(output)){
+//     console.log("Yes it is Not a Number(NaN)");
+// }else {
+//     console.log("Its a Number");
+// }
+
+
+// Task 13. Calculate square root
+// Create a variable containing 144.
+// Find its square root using Math.sqrt().
+// Sol :
+
+// let myNum = 144;
+// console.log(Math.sqrt(myNum));
 
 
 
+// Task 15. Generate a 6-digit OTP
+// Generate a random six-digit OTP.
+
+// Requirements:
+// - Use Math.random().
+// - Use Math.floor().
+// - OTP must always contain six digits.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+// Sol :
+// const otp = Math.floor(100000 + Math.random() * 900000)
+// console.log(`Six Digit OTP Number is : ${otp}`);
 
 
 
