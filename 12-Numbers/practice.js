@@ -662,18 +662,27 @@
 // - Final price after discount.
 
 // Sol :
-const productPrize = 2000;
-const discount = 15;
+// const productPrize = 2000;
+// const discount = 15;
 
-const discountAmount = (productPrize * discount) / 100;
-const finalPrize = productPrize - discountAmount;
+// const discountAmount = (productPrize * discount) / 100;
+// const finalPrize = productPrize - discountAmount;
 
-console.log(`Old Prize is : ${productPrize}`);
-console.log(`Prize after Applied 15% Discount Coupon : ${finalPrize}`);
-
-
+// console.log(`Old Prize is : ${productPrize}`);
+// console.log(`Prize after Applied 15% Discount Coupon : ${finalPrize}`);
 
 
+// Task 17. Find the largest number in an array
+// You have:
+// let numbers = [10, 45, 89, 23, 100, 67];
+
+// Find the largest number using the spread operator and Math.max().
+
+// Sol : 
+// let numbers = [10, 45, 89, 23, 100, 67];
+
+// const outputNum = Math.max(...numbers)
+// console.log(`The Highest Value of the Given Array is : ${outputNum}`);
 
 
 
