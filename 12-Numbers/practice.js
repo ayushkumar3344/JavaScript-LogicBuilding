@@ -646,13 +646,30 @@
 
 // Sol :
 // const otp = Math.floor(100000 + Math.random() * 900000)
-// console.log(`Six Digit OTP Number is : ${otp}`);
+// console.log(`Your Six Digit OTP Is : ${otp}`);
 
 
 
 
+// Advanced Task Questions --->
+// --------------------------->
 
+// Task 16. Calculate discount
+// A product costs ₹2,000. The shop gives a 15% discount.
 
+// Calculate:
+// - Discount amount.
+// - Final price after discount.
+
+// Sol :
+const productPrize = 2000;
+const discount = 15;
+
+const discountAmount = (productPrize * discount) / 100;
+const finalPrize = productPrize - discountAmount;
+
+console.log(`Old Prize is : ${productPrize}`);
+console.log(`Prize after Applied 15% Discount Coupon : ${finalPrize}`);
 
 
 
