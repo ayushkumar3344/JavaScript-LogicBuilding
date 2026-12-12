@@ -380,14 +380,31 @@
 
 // 7. Create a custom date representing 15 August 2027
 // Sol :
-let today = new Date(2027,7,15);
-console.log(today);
+// let today = new Date(2027,7,15);
+// console.log(today);
 
 
+// ____________________________
+// Level 2 – Intermediate (8–13)
 
 
+// 8. Change the year to 2030
+// Sol : 
+// let today = new Date();
+// today.setFullYear(2030)
+// console.log(today);
 
+// 9. Change the month to December
+// Sol : 
+// let today = new Date();
+// today.setMonth(11)
+// console.log(today);
 
+// 10. Add 10 days to the current date
+// Sol :
+// let today = new Date();
+// today.setDate(10)
+// console.log("Today Date is :", today);
 
 
 
