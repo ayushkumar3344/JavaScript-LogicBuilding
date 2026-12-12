@@ -555,6 +555,103 @@
 
 
 
+// ----------------------------------------------------------->
+// Part 2: Intermediate tasks
+
+
+// Task 1. Generate random number
+// Generate a random integer between 1 and 50 using Math.random().
+// Sol :
+// const random = Math.floor(Math.random() * 50) + 1;
+// console.log("Random Numbers Is :", random);
+
+// console.log(Math.floor(Math.random() * 30) + 1);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
