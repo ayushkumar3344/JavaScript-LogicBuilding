@@ -24,6 +24,33 @@
 
 
 
+// ___________________________ Revise
+
+
+// Get Functional Methods in Javascript -->
+
+// ________ All Get Method Done _______
+// const currentDate = new Date();
+// console.log(currentDate);
+// console.log(currentDate.getFullYear());
+// console.log(currentDate.getMonth());
+// console.log(currentDate.getDate());
+// console.log(currentDate.getDay());
+// console.log(currentDate.getHours());
+// console.log(currentDate.getMinutes());
+// console.log(currentDate.getUTCFullYear());
+
+
+
+// let today = new Date();
+// console.log(today.getFullYear());
+// console.log(today.getMonth());
+// console.log(today.getDate());
+// console.log(today.getDay());
+// console.log(today.getHours());
+// console.log(today.getMinutes());
+// console.log(today.getSeconds());
+
 
 
 
