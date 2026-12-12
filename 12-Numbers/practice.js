@@ -475,25 +475,83 @@
 
 
 
+// ------------------------------------------>
+// Re practice all Number Method functions -->
 
 
 
 
+// Part 1: Beginner tasks
 
 
+// Task 1. Convert string into number
+// Create a variable containing "250" as a string.
+// - Convert it into a number.
+// - Add 150 to it.
+// - Print the result.
+
+// Sol : 
+// const myMarks = "250";
+// const myNum = Number(myMarks) + 150;
+// console.log(myNum);
 
 
+// Task 2. Convert number into string
+// Create a variable let num = 500.
+// - Convert it into a string using toString().
+// - Check its data type using typeof.
+
+// Sol :
+// let num = 500;
+// const output = num.toString()
+// console.log(typeof output);
 
 
+// Task 3. Round decimal numbers
+// You have let price = 45.6789.
+// - Round it to 2 decimal places.
+// - Use toFixed().
+
+// Sol :
+// let price = 45.6789
+// console.log(price.toFixed(2));
 
 
+// Task 4. Find the largest number
+// You have three numbers:
+// Find the largest number using Math.max().
+
+// Sol : 
+// let a = 45;
+// let b = 89;
+// let c = 23;
+
+// const result = Math.max(a,b,c);
+// console.log(result);
 
 
+// Task 5. Check even or odd
+// Create a variable containing 27.
+// - Use the modulus % operator.
+// - Check whether the number is even or odd.
+
+// Sol : 
+// let myNum = 27;
+// if(myNum % 2 === 0){
+//     console.log("Even Number");
+// } else{
+//     console.log("Odd Number");
+// }
 
 
+// Task 7. Remove decimal values
+// You have let num = 45.987.
 
+// Use Math.trunc() to remove the decimal part.
 
-
+// Sol : 
+// let num = 45.987
+// console.log(Math.trunc(num));
 
 
 
