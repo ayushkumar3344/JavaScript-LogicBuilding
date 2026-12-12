@@ -568,11 +568,26 @@
 // console.log(Math.floor(Math.random() * 30) + 1);
 
 
+// Task 2. A student gets 425 marks out of 500.
+// - Calculate the percentage.
+// - Display the result using toFixed(2).
+// Sol :
+// let totalMarks = 500;
+// let obtainedMarks = 470;
+
+// const percentage = (obtainedMarks / totalMarks) * 100
+// console.log("Total Percentage :", percentage.toFixed(2));
 
 
+// Task 10. Convert string into integer
+// You have:
+// let value = "250px";
+// Convert it into an integer using parseInt().
+// Sol :
 
-
-
+// let value = "250px";
+// let integerVal = parseInt(value);
+// console.log(integerVal);
 
 
 
