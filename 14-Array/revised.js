@@ -69,9 +69,14 @@
 
 
 
+// -------------------------------->
+// Nested Array In JavaScript :
 
+// const myArr = [401,482,824,620, [389,295,264,5943, [394,773,354,392]], 439,939,[284,522,135,[224,139,593]]];
+// const simpleArray = myArr.flat(Infinity);
 
-
+// console.log(myArr);
+// console.log(simpleArray);
 
 
 
