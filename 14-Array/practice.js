@@ -204,10 +204,54 @@
 
 
 
+// ______________________________________________________________________
+// Problem Solving Example Questions --->
+
+// 25 JavaScript Array Practice Tasks ---------->
 
 
+// Level 1 – Beginner
+
+// Q1. Find the Array Length
+// Create an array of 10 different numbers and print the total number of elements.
+// Sol :
+// const myArr = [45,36,93,52,92,33,94,24,93,29];
+// console.log(myArr);
+// console.log("Total Length of Array is :", myArr.length);
+
+// Q2. Add an Element at the End
+// Create an array of fruits. Add "Mango" at the end and print the updated array.
+// Sol :
+// const fruits = ["Apple", "Bnana", "Orange", "Graphes", "PineApple"];
+// console.log("Old Array is :", fruits);
+// const output = fruits.push("Mango");
+// console.log("Updated Array is :", fruits);
+
+// Q3. Add an Element at the Beginning
+// Create an array of five cities. Add "Chandigarh" at the beginning.
+// Sol :
+// const cities = ["Banglore","Rajsthan","Jaipur","Lahore","Pakistan"];
+// cities.unshift("chandigarh");
+// console.log("New Array is :", cities);
+
+// Q4. Remove the Last Element
+// Create an array of five programming languages and remove the last element.
+// Sol :
+// const languages = ["Python","Java","Ruby","React","JavaScript"];
+// console.log(languages);
+// languages.pop()
+// console.log(languages);
+
+// Q5. Remove the First Element
+// Create an array of five student names and remove the first student.
+// Sol :
+// const studentNames = ["Rahul","Ayush","Rakesh","Vinod","Jyoti"];
+// console.log(studentNames);
+// studentNames.shift();
+// console.log(studentNames);
 
 
+// ___________________________________________________________________________
 
 
 
