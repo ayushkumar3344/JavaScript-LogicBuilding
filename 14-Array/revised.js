@@ -42,13 +42,30 @@
 
 
 
+// Array Class 2 of Chai Or Code :
+// ____________________________________
+
+
+// const marvelHeroes = ["Saktiman", "Spidertman", "Hanuman", "IronMan"];
+// const indianHeroes = ["FlyingJatt", "SuperSingh", "Hulk"];
+
+// // marvelHeroes.push(indianHeroes)
+// // console.log("Output is :", marvelHeroes);
+
+// const newArray = marvelHeroes.concat(indianHeroes)
+// console.log("New Array is :", newArray);
 
 
 
+// -------------------------------->
+// SpreadOperator In JavaScript :
 
 
+// const studentName = ["Ayush", "Sahil", "Gourav", "Shiwali", "Krishna", "Karan"];
+// const otherNames = ["Mohit", "Rakesh", "Bitu", "Yashpal", "Yadwinder"];
 
-
+// const newArray = [ ...studentName, ...otherNames ];
+// console.log("My New Array is :", newArray);
 
 
 
