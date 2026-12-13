@@ -9,3 +9,107 @@
 // console.log(myHeroes.__proto__);
 
 
+// Array Methods :
+
+// const myArr = [0,1,2,3,4,5,6];
+// myArr.push(10,11,12);
+// myArr.pop();
+// myArr.unshift(100,101);
+// myArr.shift()
+
+// console.log(myArr.includes(2));
+// console.log(myArr.indexOf(5));
+
+// const newArr = myArr.join();
+
+// console.log("Old Array is :", myArr);
+// console.log("New Array :", newArr);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
