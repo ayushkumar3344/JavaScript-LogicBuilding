@@ -272,20 +272,72 @@
 // console.log(result);
 
 
+// _________________________________________________________________________________
+// Level 2 – Intermediate
 
+// Q9. Extract Array Elements
+// Given:
+// let numbers = [10, 20, 30, 40, 50, 60, 70];
+// Create a new array containing elements from index 2 to index 5 (excluding the ending index).
+// Sol :
+// let numbers = [10, 20, 30, 40, 50, 60, 70];
+// const newArray = numbers.slice(2,5);
+// console.log("Numbers is :", numbers);
+// console.log("newArray :", newArray);
 
+// Q10. Copy an Array
+// Create an array of five numbers and make an independent copy without manually writing its elements again.
+// Sol : 
+// let numbers = [10, 20, 30, 40, 50, 60, 70];
+// const newArray = [...numbers];
+// console.log("Old Array :", numbers);
+// console.log("New Array :", newArray);
 
+// Q11. Reverse an Array
+// Given:
+// let numbers = [10, 20, 30, 40, 50];
+// Print the elements in reverse order.
+// Sol :
+// let numbers = [10, 20, 30, 40, 50];
+// numbers.reverse();
+// console.log("Reversed Array Is :", numbers);
 
+// Q14. Join Array Elements
+// Given:
+// let words = ["I", "Love", "JavaScript"];
+// Convert them into:
+// I Love JavaScript
+// Sol :
+// let words = ["I", "Love", "JavaScript"];
+// const sentence = words.join()
+// console.log("Sentence is :", sentence);
 
+// Q15. Remove Specific Elements
+// Given:
+// let students = ["Ayush", "Rahul", "Aman", "Vikas", "Rohit"];
+// Remove "Aman" from the array without creating a completely new array manually.
+// Sol : 
+// let students = ["Ayush", "Rahul", "Aman", "Vikas", "Rohit"];
+// students.splice(2,1);
+// console.log(students);
 
+// Q16. Insert an Element at a Specific Position
+// Given:
+// let numbers = [10, 20, 40, 50];
+// Insert 30 between 20 and 40.
+// Sol :
+// let numbers = [10, 20, 40, 50];
+// numbers.splice(2,0,35)
+// console.log(numbers);
 
-
-
-
-
-
-
-
+// Q17. Replace an Array Element
+// Given:
+// let fruits = ["Apple", "Banana", "Orange", "Mango"];
+// Replace "Orange" with "Grapes".
+// Sol : 
+// let fruits = ["Apple", "Banana", "Orange", "Mango"];
+// fruits.splice(2,1,"Grapes");
+// console.log(fruits);
 
 
 
