@@ -250,16 +250,26 @@
 // studentNames.shift();
 // console.log(studentNames);
 
+// Q6. Check an Element's Position
+// Create an array of numbers and find the position of number 50.
+// Sol : 
+// const numbers = [45,92,63,72,39,50,23,24,65];
+// console.log(numbers.indexOf(50));
 
-// ___________________________________________________________________________
+// Q7. Check Whether an Element Exists
+// Create an array of programming languages and check whether "JavaScript" exists.
+// Sol :
+// const languages = ["Python","Java","Ruby","React","JavaScript"];
+// console.log(languages.includes("JavaScript"));
 
-
-
-
-
-
-
-
+// Q8. Convert Array into String
+// Create an array:
+// let fruits = ["Apple", "Banana", "Mango", "Orange"];
+// Convert the array into a single string separated by commas.
+// Sol : 
+// let fruits = ["Apple", "Banana", "Mango", "Orange"];
+// const result = fruits.join();
+// console.log(result);
 
 
 
