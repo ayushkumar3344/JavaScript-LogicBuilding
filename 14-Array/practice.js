@@ -340,6 +340,99 @@
 // console.log(fruits);
 
 
+// Level 3 – Advanced Problem-Solving Solutions
+
+// Q18. Merge Two Arrays
+// Given:
+// let boys = ["Ayush", "Rahul", "Aman"];
+// let girls = ["Priya", "Neha", "Simran"];
+// Combine both arrays into one array.
+// Sol : 
+// let boys = ["Ayush", "Rahul", "Aman"];
+// let girls = ["Priya", "Neha", "Simran"];
+// const mergeArray = [...boys,...girls];
+// console.log(mergeArray);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
