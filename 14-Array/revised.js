@@ -81,7 +81,25 @@
 
 
 
+// -------------------------------->
+// Important Secret Array Methods In JavaScript :
 
+
+
+// from() Array Method >>
+// const fullName = "Ayush Kumar";
+// console.log(typeof fullName);
+// const convertedArray = Array.from(fullName);
+// console.log("Converted Array :", convertedArray);
+
+
+// of() Array Method
+// const num1 = 434;
+// const num2 = 892;
+// const num3 = 947;
+// const num4 = 274;
+
+// console.log(Array.of(num1,num2,num3,num4));
 
 
 
