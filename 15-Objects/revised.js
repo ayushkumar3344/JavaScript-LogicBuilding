@@ -45,6 +45,33 @@
 
 // ------------------------------------------------------------------>
 
+// #Objecs Video 2 -->
+// ----------------------
+
+// const tinderUser = new Object();
+const tinderUser = {};
+
+tinderUser.id = "78256";
+tinderUser.name = "Vishal Mishra";
+tinderUser.isLoggedIn = false;
+
+// console.log("Object is :", tinderUser);
+
+const regularUser = {
+    email : "sofi67@gmail.com",
+    employees : {
+        user1 : {
+            firstName : "Vinod",
+            lastName : "khanna",
+        },
+        user2 : {
+            firstName : "Keshav",
+            lastName : "Chaturvedi",
+        },
+    },
+}
+
+// console.log(regularUser.employees.user2.firstName); 
 
 
 
