@@ -628,25 +628,85 @@
 // console.log(user);
 
 
+// Level 2: Basic Logic Building
+
+// Q6. Count Object Properties
+// Create an object containing 5 properties. Count how many properties exist without manually counting them.
+// Sol :
+// const user = {
+//     firstname : "Ayush",
+//     lastname : "kumar",
+//     age : 24,
+//     birthyear : 2004,
+//     gmailID : "kumarayush8117@gmail.com",
+// }
+
+// console.log(Object.keys(user).length)
 
 
+// Q7. Check Property Exists
+// Create a student object. Check whether the property marks exists in the object.
+// Sol :
+// const user = {
+//     firstname : "Ayush",
+//     lastname : "kumar",
+//     age : 24,
+//     birthyear : 2004,
+//     gmailID : "kumarayush8117@gmail.com",
+// }
+
+// console.log(user.hasOwnProperty("age"));
 
 
+// Q8. Print Object Keys
+// Create a product object containing name, price, category, and stock. Print all property names using a loop.
+// Sol : 
+// const product = {
+//     name : "Colgate",
+//     price : 50,
+//     category : "Premium",
+//     stock : 2,
+// }
+
+// for(let item in product){
+//     console.log(item);
+// }
 
 
+// Q9. Print Object Values
+// Create an employee object containing name, salary, department, and experience. Print all values using a loop.
+// Sol :
+// const employee = {
+//     name : "rahul",
+//     salary : 73000,
+//     department : "Interior Designer",
+//     experience : 4,
+// }
+
+// for(let data in employee){
+//     console.log(employee[data]);
+// }
 
 
+// Q10. Sum Object Values
+// Create an object containing 5 subjects and their marks.
+// Calculate the total marks using a loop.
+// Sol :
+// let student = {
+//     Mathematics: 85,
+//     English: 78,
+//     Computer: 92,
+//     Science: 88,
+//     History: 75
+// };
 
+// let total = 0;
 
+// for(let data in student){
+//     total = total + student[data]
+// }
 
-
-
-
-
-
-
-
-
+// console.log("Total Numbers Are  :", total);
 
 
 
