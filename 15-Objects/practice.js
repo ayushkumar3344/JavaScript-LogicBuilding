@@ -541,18 +541,91 @@
 
 
 
+// ____________________________________________________________________________________________
+// # Problem Solving Object Tasks -------------->
 
 
+// 20 JavaScript Object Practice Tasks
+
+// #Beginner Level :
+
+// Q1. Create a Person Object
+// Create an object containing:
+// - name
+// - age
+// - city
+// - profession
+// Print all properties individually.
+
+// Sol : 
+// const user = {
+//     name : "Rakesh",
+//     age : 35,
+//     city : "Gandhi Nagar",
+//     profession : "Software Developer",
+// }
+
+// console.log(user.name);
+// console.log(user.age);
+// console.log(user.city);
+// console.log(user.profession);
 
 
+// Q2. Access Object Properties
+// Create a student object with name, age, course, and marks. Access and print the name and marks using both dot notation and bracket notation.
+// Sol : 
+// const student = {
+//     name : "Priya Mishra",
+//     age : 25,
+//     course : "B.tech",
+//     marks : 450,
+// }
+
+// console.log(student.name);
+// console.log(student.marks);
+// console.log(student["name"]);
+// console.log(student["marks"]);
 
 
+// Q3. Update Object Values
+// Create a mobile object with brand, price, and color. Update its price and color, then print the updated object.
+// Sol :
+// const mobile = {
+//     brand : "Apple",
+//     price : 84000,
+//     color : "Orange",
+// }
+
+// mobile.price = 64000
+// mobile.color = "White"
+// console.log(mobile);
 
 
+// Q4. Add New Properties
+// Create a car object with brand and model. Add two new properties: year and fuelType.
+// Sol : 
+// const car = {
+//     brand : "Fortuner",
+//     model : 2010,
+// }
+
+// car.year = 2026
+// car.fuelType = "Petrol"
+// console.log(car);
 
 
+// Q5. Delete Object Properties
+// Create a user object with name, email, password, and age. Delete the password property and print the remaining object.
+// Sol : 
+// const user = {
+//     name : "Vishal Yadav",
+//     email : "vishal667@gmail.com",
+//     password : 344456,
+//     age : 27,
+// }
 
-
+// delete user.password
+// console.log(user);
 
 
 

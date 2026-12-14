@@ -74,229 +74,229 @@ const regularUser = {
 // console.log(regularUser.employees.user2.firstName); 
 
 
-const student = {
-    fullName : "Parteek",
-    lastname : "Goyal",
-    age : 17,
-}
+// const student = {
+//     fullName : "Parteek",
+//     lastname : "Goyal",
+//     age : 17,
+// }
 
-const Address = {
-    village : "Shimla",
-    state : "Himachal Pradesh (H.p)",
-    country : "India"
-}
+// const Address = {
+//     village : "Shimla",
+//     state : "Himachal Pradesh (H.p)",
+//     country : "India"
+// }
 
 // const userData = {student, Address}    <---- Its Not a Good Way To Bind It.
 // const userData = Object.assign({},student,Address);  // <--- Important  
 
-const userData = {...student, ...Address}   // Recommended Method ByDevelopers
+// const userData = {...student, ...Address}   // Recommended Method ByDevelopers
 // console.log("Proper Data is :", userData);
 
 
 // ------------------------------------------------------------------>
 
-const persons = [
-  {
-    id: 1,
-    name: "Ayush",
-    age: 22,
-    gender: "Male",
-    city: "Chandigarh",
-    profession: "Developer",
-    salary: 35000,
-    isMarried: false
-  },
-  {
-    id: 2,
-    name: "Rahul",
-    age: 25,
-    gender: "Male",
-    city: "Delhi",
-    profession: "Designer",
-    salary: 45000,
-    isMarried: true
-  },
-  {
-    id: 3,
-    name: "Priya",
-    age: 23,
-    gender: "Female",
-    city: "Mumbai",
-    profession: "Teacher",
-    salary: 30000,
-    isMarried: false
-  },
-  {
-    id: 4,
-    name: "Aman",
-    age: 28,
-    gender: "Male",
-    city: "Mohali",
-    profession: "Developer",
-    salary: 60000,
-    isMarried: true
-  },
-  {
-    id: 5,
-    name: "Neha",
-    age: 26,
-    gender: "Female",
-    city: "Chandigarh",
-    profession: "HR Manager",
-    salary: 50000,
-    isMarried: true
-  },
-  {
-    id: 6,
-    name: "Rohit",
-    age: 21,
-    gender: "Male",
-    city: "Jaipur",
-    profession: "Student",
-    salary: 0,
-    isMarried: false
-  },
-  {
-    id: 7,
-    name: "Simran",
-    age: 24,
-    gender: "Female",
-    city: "Delhi",
-    profession: "Developer",
-    salary: 55000,
-    isMarried: false
-  },
-  {
-    id: 8,
-    name: "Karan",
-    age: 30,
-    gender: "Male",
-    city: "Pune",
-    profession: "Manager",
-    salary: 80000,
-    isMarried: true
-  },
-  {
-    id: 9,
-    name: "Anjali",
-    age: 22,
-    gender: "Female",
-    city: "Mohali",
-    profession: "Student",
-    salary: 0,
-    isMarried: false
-  },
-  {
-    id: 10,
-    name: "Vikas",
-    age: 27,
-    gender: "Male",
-    city: "Mumbai",
-    profession: "Developer",
-    salary: 65000,
-    isMarried: true
-  },
-  {
-    id: 11,
-    name: "Pooja",
-    age: 29,
-    gender: "Female",
-    city: "Jaipur",
-    profession: "Doctor",
-    salary: 90000,
-    isMarried: true
-  },
-  {
-    id: 12,
-    name: "Arjun",
-    age: 23,
-    gender: "Male",
-    city: "Delhi",
-    profession: "Student",
-    salary: 0,
-    isMarried: false
-  },
-  {
-    id: 13,
-    name: "Mehak",
-    age: 25,
-    gender: "Female",
-    city: "Pune",
-    profession: "Designer",
-    salary: 42000,
-    isMarried: false
-  },
-  {
-    id: 14,
-    name: "Sahil",
-    age: 32,
-    gender: "Male",
-    city: "Chandigarh",
-    profession: "Manager",
-    salary: 95000,
-    isMarried: true
-  },
-  {
-    id: 15,
-    name: "Isha",
-    age: 21,
-    gender: "Female",
-    city: "Mumbai",
-    profession: "Student",
-    salary: 0,
-    isMarried: false
-  },
-  {
-    id: 16,
-    name: "Varun",
-    age: 26,
-    gender: "Male",
-    city: "Mohali",
-    profession: "Developer",
-    salary: 70000,
-    isMarried: false
-  },
-  {
-    id: 17,
-    name: "Kavita",
-    age: 31,
-    gender: "Female",
-    city: "Delhi",
-    profession: "Doctor",
-    salary: 85000,
-    isMarried: true
-  },
-  {
-    id: 18,
-    name: "Deepak",
-    age: 24,
-    gender: "Male",
-    city: "Jaipur",
-    profession: "Designer",
-    salary: 40000,
-    isMarried: false
-  },
-  {
-    id: 19,
-    name: "Riya",
-    age: 27,
-    gender: "Female",
-    city: "Pune",
-    profession: "Developer",
-    salary: 75000,
-    isMarried: true
-  },
-  {
-    id: 20,
-    name: "Harsh",
-    age: 29,
-    gender: "Male",
-    city: "Chandigarh",
-    profession: "Manager",
-    salary: 88000,
-    isMarried: false
-  },
-];
+// const persons = [
+//   {
+//     id: 1,
+//     name: "Ayush",
+//     age: 22,
+//     gender: "Male",
+//     city: "Chandigarh",
+//     profession: "Developer",
+//     salary: 35000,
+//     isMarried: false
+//   },
+//   {
+//     id: 2,
+//     name: "Rahul",
+//     age: 25,
+//     gender: "Male",
+//     city: "Delhi",
+//     profession: "Designer",
+//     salary: 45000,
+//     isMarried: true
+//   },
+//   {
+//     id: 3,
+//     name: "Priya",
+//     age: 23,
+//     gender: "Female",
+//     city: "Mumbai",
+//     profession: "Teacher",
+//     salary: 30000,
+//     isMarried: false
+//   },
+//   {
+//     id: 4,
+//     name: "Aman",
+//     age: 28,
+//     gender: "Male",
+//     city: "Mohali",
+//     profession: "Developer",
+//     salary: 60000,
+//     isMarried: true
+//   },
+//   {
+//     id: 5,
+//     name: "Neha",
+//     age: 26,
+//     gender: "Female",
+//     city: "Chandigarh",
+//     profession: "HR Manager",
+//     salary: 50000,
+//     isMarried: true
+//   },
+//   {
+//     id: 6,
+//     name: "Rohit",
+//     age: 21,
+//     gender: "Male",
+//     city: "Jaipur",
+//     profession: "Student",
+//     salary: 0,
+//     isMarried: false
+//   },
+//   {
+//     id: 7,
+//     name: "Simran",
+//     age: 24,
+//     gender: "Female",
+//     city: "Delhi",
+//     profession: "Developer",
+//     salary: 55000,
+//     isMarried: false
+//   },
+//   {
+//     id: 8,
+//     name: "Karan",
+//     age: 30,
+//     gender: "Male",
+//     city: "Pune",
+//     profession: "Manager",
+//     salary: 80000,
+//     isMarried: true
+//   },
+//   {
+//     id: 9,
+//     name: "Anjali",
+//     age: 22,
+//     gender: "Female",
+//     city: "Mohali",
+//     profession: "Student",
+//     salary: 0,
+//     isMarried: false
+//   },
+//   {
+//     id: 10,
+//     name: "Vikas",
+//     age: 27,
+//     gender: "Male",
+//     city: "Mumbai",
+//     profession: "Developer",
+//     salary: 65000,
+//     isMarried: true
+//   },
+//   {
+//     id: 11,
+//     name: "Pooja",
+//     age: 29,
+//     gender: "Female",
+//     city: "Jaipur",
+//     profession: "Doctor",
+//     salary: 90000,
+//     isMarried: true
+//   },
+//   {
+//     id: 12,
+//     name: "Arjun",
+//     age: 23,
+//     gender: "Male",
+//     city: "Delhi",
+//     profession: "Student",
+//     salary: 0,
+//     isMarried: false
+//   },
+//   {
+//     id: 13,
+//     name: "Mehak",
+//     age: 25,
+//     gender: "Female",
+//     city: "Pune",
+//     profession: "Designer",
+//     salary: 42000,
+//     isMarried: false
+//   },
+//   {
+//     id: 14,
+//     name: "Sahil",
+//     age: 32,
+//     gender: "Male",
+//     city: "Chandigarh",
+//     profession: "Manager",
+//     salary: 95000,
+//     isMarried: true
+//   },
+//   {
+//     id: 15,
+//     name: "Isha",
+//     age: 21,
+//     gender: "Female",
+//     city: "Mumbai",
+//     profession: "Student",
+//     salary: 0,
+//     isMarried: false
+//   },
+//   {
+//     id: 16,
+//     name: "Varun",
+//     age: 26,
+//     gender: "Male",
+//     city: "Mohali",
+//     profession: "Developer",
+//     salary: 70000,
+//     isMarried: false
+//   },
+//   {
+//     id: 17,
+//     name: "Kavita",
+//     age: 31,
+//     gender: "Female",
+//     city: "Delhi",
+//     profession: "Doctor",
+//     salary: 85000,
+//     isMarried: true
+//   },
+//   {
+//     id: 18,
+//     name: "Deepak",
+//     age: 24,
+//     gender: "Male",
+//     city: "Jaipur",
+//     profession: "Designer",
+//     salary: 40000,
+//     isMarried: false
+//   },
+//   {
+//     id: 19,
+//     name: "Riya",
+//     age: 27,
+//     gender: "Female",
+//     city: "Pune",
+//     profession: "Developer",
+//     salary: 75000,
+//     isMarried: true
+//   },
+//   {
+//     id: 20,
+//     name: "Harsh",
+//     age: 29,
+//     gender: "Male",
+//     city: "Chandigarh",
+//     profession: "Manager",
+//     salary: 88000,
+//     isMarried: false
+//   },
+// ];
 
 
 // console.log(persons[10].name);
