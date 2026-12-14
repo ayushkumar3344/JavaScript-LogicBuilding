@@ -74,6 +74,23 @@ const regularUser = {
 // console.log(regularUser.employees.user2.firstName); 
 
 
+const student = {
+    fullName : "Parteek",
+    lastname : "Goyal",
+    age : 17,
+}
+
+const Address = {
+    village : "Shimla",
+    state : "Himachal Pradesh (H.p)",
+    country : "India"
+}
+
+// const userData = {student, Address}    <---- Its Not a Good Way To Bind It.
+// const userData = Object.assign({},student,Address);  // <--- Important  
+
+const userData = {...student, ...Address}   // Recommended Method ByDevelopers
+// console.log("Proper Data is :", userData);
 
 
 
