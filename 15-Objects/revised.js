@@ -309,8 +309,36 @@ const persons = [
 // console.log(Object.entries(persons[10]));
 // console.log(persons[10].hasOwnProperty("name"));
 
+// -----------------------------------------------------------------------------------------
+// -----------------------------------------------------------------------------------------
 
 
+// Video 3 - Object >>>
+// _______________________
+
+// const course = {
+//   coursename : "js in hindi",
+//   price : 999,
+//   courseinstructor : "Ayush",
+// }
+
+// console.log(course.courseinstructor);
+
+// Basic Intro of API -->
+
+// {
+//   name : "Mohit Sharma"
+//   course : "youtubeKing"
+//   prize : 8999
+//   planExpire : "Feburary"
+// }
+
+// [
+//   {},
+//   {},
+//   {},
+//   {},
+// ]
 
 
 
