@@ -60,9 +60,17 @@
 // const result = userLoginMessage("Ayush","dje99")
 // console.log("Login Data :", result);
 
+// ---------> (6)
 
+// function userLoginMessage(username = "Vinod Khanna"){
+//     if(!username){
+//         console.log("Please Enter the UserName");
+//     }
+//     return `${username} Just LoggedIn`
+// }
 
-
+// const result = userLoginMessage()
+// console.log("Login Data :", result);
 
 
 
