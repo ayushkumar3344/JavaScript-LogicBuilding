@@ -89,7 +89,13 @@
 // console.log("The Final Output is :", result);
 
 
+// Second Case Study :
+// function calculateCartShopping(val1,val2, ...amount1){
+//     return amount1;
+// }
 
+// const result = calculateCartShopping(495,783,305,589,842);
+// console.log("The Final Output is :", result);
 
 
 
