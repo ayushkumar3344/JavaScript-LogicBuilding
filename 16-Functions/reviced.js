@@ -99,8 +99,19 @@
 
 
 
+// Objects with Functions :
 
+// const user = {
+//     username : "Rohit Kumar Yadav",
+//     itemPrice : 4999,
+// }
 
+// function handleObject(anyObject){
+//     return `User name is ${anyObject.username} and Item Price is ${anyObject.itemPrice}`
+// }
+
+// const resultData = handleObject(user);
+// console.log("User Data :", resultData);
 
 
 
