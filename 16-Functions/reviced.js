@@ -9,3 +9,9 @@
 // }
 
 // myName();
+
+// function mySum(num1, num2){
+//     console.log(num1 + num2);
+// }
+
+// mySum(44,34);
