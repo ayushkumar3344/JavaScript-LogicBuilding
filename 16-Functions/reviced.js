@@ -101,6 +101,8 @@
 
 // Objects with Functions :
 
+
+// ------------------
 // const user = {
 //     username : "Rohit Kumar Yadav",
 //     itemPrice : 4999,
@@ -114,6 +116,18 @@
 // console.log("User Data :", resultData);
 
 
+// Array with Functions :
+
+
+// -------------------
+// const myNum = [452,983,592,620,739];
+
+// function handleArray(getArray){
+//     return getArray[3];
+// }
+
+// const result = handleArray(myNum);
+// console.log("Third Index value is :", result);
 
 
 
