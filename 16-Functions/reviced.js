@@ -40,6 +40,77 @@
 // const result = userLoginMessage("Ayush Kumar","ayush@8547");
 // console.log("Login Data :", result);
 
+// ---------> (5)
+
+// function userLoginMessage(username,password){
+//     if(username === undefined){
+//         console.log("Please Enter the UserName");
+//     } else if(password === undefined){
+//         console.log("Please enter the password");
+//     } else{
+//         console.log("Everything Good");
+//     }
+//     return `${username} Just LoggedIn 
+//     Or His Password is ${password}`
+// }
+
+// // const result = userLoginMessage("Ayush Kumar","ayush@8547");
+// // console.log("Login Data :", result);
+
+// const result = userLoginMessage("Ayush","dje99")
+// console.log("Login Data :", result);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
