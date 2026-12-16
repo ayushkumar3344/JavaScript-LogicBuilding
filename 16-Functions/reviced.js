@@ -75,8 +75,18 @@
 
 
 
+// Functions Video (2) -->
+// ----------------------
 
+// Title is :- Functions with Object and Array.
 
+// First Case Study :
+// function calculateCartShopping(...amount1){
+//     return amount1;
+// }
+
+// const result = calculateCartShopping(495,783,305,589,842);
+// console.log("The Final Output is :", result);
 
 
 
