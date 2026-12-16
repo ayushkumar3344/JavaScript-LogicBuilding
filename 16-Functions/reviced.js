@@ -29,3 +29,25 @@
 
 // const result = mySum(45,25);
 // console.log("Result is :", result);
+
+// --------> (4)
+
+// function userLoginMessage(username,password){
+//     return `${username} Just LoggedIn 
+//     Or His Password is ${password}`
+// }
+
+// const result = userLoginMessage("Ayush Kumar","ayush@8547");
+// console.log("Login Data :", result);
+
+
+
+
+
+
+
+
+
+
+
+
