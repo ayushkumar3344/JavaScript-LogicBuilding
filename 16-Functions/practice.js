@@ -314,13 +314,47 @@
 
 // Level 2: Function with Conditions
 
+// 6. Check Positive or Negative
+// Create a function that accepts a number and checks whether it is positive, negative, or zero.
+// Sol :
+// function check(num){
+//     if(num > 0){
+//         return "Positive Number"
+//     } else if(num < 0){
+//         return "Negative Number"
+//     } else{
+//         return "Its Zero"
+//     }
+// }
 
+// const output = check(0);
+// console.log("The Number Weather is :", output);
 
+// 7. Calculate Discount
+// Create a function that accepts a product price and discount percentage and returns the final price.
+// Sol :
+// function productData(price, discount){
+//     let discountPrice = price * discount / 100;
+//     let finalPrice = price - discountPrice;
+//     return finalPrice
+// }
 
+// const output = productData(7839,45)
+// console.log("Output is :", output);
 
+// 8. Check Voting Eligibility
+// Create a function that accepts a person's age and checks whether they are eligible to vote.
+// Sol :
+// function checkEligibility(name,age){
+//     if(age >= 18){
+//         return `${name} you are eligible for voting`
+//     } else {
+//         return `${name} Sorry your are underAge, Not Eligible for Vote`
+//     }
+// }
 
-
-
+// const output = checkEligibility("Mohit Chouhan", 43)
+// console.log("Dear User :", output);
 
 
 
