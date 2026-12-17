@@ -255,13 +255,42 @@
 
 
 
+// ---------------------------> Practice Examples
 
 
+// Level 1: Basic Functions
 
+// 1. Add Two Numbers
+// Create a function that accepts two numbers and returns their sum.
+// Sol :
+// function mySum(num1, num2){
+//     console.log("Total Answer is : ", num1 + num2);
+// }
+// mySum(674,385);
 
+// 2. Square a Number
+// Create a function that accepts a number and returns its square.
+// Sol :
+// function mySum(number){
+//     return number * number
+// }
+// const result = mySum(10);
+// console.log("Answer is :", result);
 
+// 3. Check Even or Odd
+// Create a function that accepts a number and returns whether it is even or odd.
+// Sol :
+// function checkOperator(num){
+//     if(num % 2 === 0){
+//         console.log("Even Number", num); 
+//     } else {
+//         console.log("Odd Number", num);
+//     }
+//     return num;
+// }
 
-
+// const result = checkOperator(97);
+// console.log("Final Output", result);
 
 
 
