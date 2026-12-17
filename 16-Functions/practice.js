@@ -356,11 +356,47 @@
 // const output = checkEligibility("Mohit Chouhan", 43)
 // console.log("Dear User :", output);
 
+// 9. Find Largest of Three Numbers
+// Create a function that accepts three numbers and returns the largest number.
+// Sol : 
+// function findLargest(num1,num2,num3){
+//     return Math.max(num1,num2,num3)
+// }
+
+// const output = findLargest(945,403,604);
+// console.log("Largest Number is :", output);
+
+// 10. Calculate Grade
+// Create a function that accepts marks and returns a grade:
+// - 90–100 = A
+// - 80–89 = B
+// - 70–79 = C
+// - 60–69 = D
+// - Below 60 = Fail
+// Sol :
+// function checkGrade(marks){
+//     if(marks >= 90 && marks <= 100){
+//         return "Grade A"
+//     } else if(marks >= 80){
+//         return "Grade B"
+//     } else if(marks >= 70){
+//         return "Grade C"
+//     } else if(marks >= 60){
+//         return "Grade D"
+//     } else if(marks >= 0){
+//         return "Fail"
+//     } else {
+//         return "Invalid Marks"
+//     }
+// }
+
+// const output = checkGrade(24)
+// console.log("Your Grade is :", output);
 
 
 
-
-
+// Level 3: String Functions
+// _________________________
 
 
 
