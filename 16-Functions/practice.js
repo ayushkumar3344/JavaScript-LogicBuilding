@@ -399,19 +399,48 @@
 // _________________________
 
 
+// 11. Reverse a String
+// Create a function that accepts a string and returns it in reverse order.
+// Sol : 
+// function reverseData(str){
+//     return  str.split("").reverse().join("");
+// }
 
+// const output = reverseData("AyushBhai");
+// console.log("Reverse Data is :", output);
 
+// 12. Count String Characters
+// Create a function that accepts a string and returns the total number of characters.
+// Sol :
+// function totalChar(str){
+//     return str.length;
+// }
 
+// const output = totalChar("Ayush Methta")
+// console.log("Ouput is :", output);
 
+// 13. Convert to Uppercase
+// Create a function that accepts a string and converts it into uppercase.
+// Sol :
+// function large(str){
+//     return str.toUpperCase()
+// }
 
+// const output = large("ayush bhai zindabaad")
+// console.log("The Capital Characters are :", output);
 
+// 15. First Character
+// Create a function that accepts a string and returns its first character.
+// Sol : 
+// function firstChar(str){
+//     return str.charAt(0);
+// }
 
+// const output = firstChar("Mohit Sharma");
+// console.log("Fist Character is:", output);
 
-
-
-
-
-
+// const name = "Ayush";
+// console.log(name.__proto__);
 
 
 
