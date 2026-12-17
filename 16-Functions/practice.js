@@ -292,10 +292,27 @@
 // const result = checkOperator(97);
 // console.log("Final Output", result);
 
+// 4. Find Maximum Number
+// Create a function that accepts two numbers and returns the greater number.
+// Sol :
+// function findMax(num1,num2){
+//     return Math.max(num1,num2)
+// }
+// const output = findMax(50,30);
+// console.log("Highest Number is :", output);
 
+// 5. Convert Celsius to Fahrenheit
+// Create a function that accepts Celsius and converts it into Fahrenheit.
+// Formula: (Celsius × 9/5) + 32
+// Sol :
+// function convertTemperature(Celsius){
+//     return (Celsius * 9/5) + 32
+// }
 
+// const output = convertTemperature(45);
+// console.log("Fahrenheit Temperature is :", output);
 
-
+// Level 2: Function with Conditions
 
 
 
