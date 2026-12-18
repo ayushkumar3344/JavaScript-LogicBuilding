@@ -47,6 +47,12 @@
 // chai()
 
 
+// const mySum = (num1,num2) => {
+//     return num1 + num2;
+// }
+
+// const output = mySum(458,836);
+// console.log("Output is :", output);
 
 
 
