@@ -18,12 +18,33 @@
 // console.log(this);
 
 
+// ------------------------------> Array Function Discussion :
 
 
+// 1---> First Way to Create Functions :
+// function chai(){
+//     console.log(this);
+// }
+
+// chai()
 
 
+// 2---> Second way to create functions :
+// const chai = function(){
+//     let userName = "Ayush Bhai";
+//     console.log(this);
+// }
+
+// chai()
 
 
+// 3---> Third way to create functions :
+// const chai = () => {
+//     let userName = "Ayush Kumar";
+//     console.log(this);
+// }
+
+// chai()
 
 
 
