@@ -482,7 +482,36 @@
 // const output = handleArray(myArr);
 // console.log("First Element is :", output);
 
+// 19. Student Information
+// Create a function that accepts a student object containing name, age, and marks and returns a formatted student introduction.
+// Sol :
+// const student = {
+//     name : "Vipul Yadav",
+//     age : 32,
+//     marks : 435,
+// }
 
+// function handleObject(anyObj){
+//     return `Hye, my Name is ${anyObj.name} and I am ${anyObj.age} years old and my Marks in 12th is ${anyObj.marks} out of 500.`
+// }
+
+// const output = handleObject(student);
+// console.log("The Student Introduction is :", output);
+
+// 20. Calculate Total Price
+// Create a function that accepts a product object containing price and quantity and returns the total price.
+// Sol :
+// const productData = {
+//     price : 4999,
+//     quantity : 3,
+// }
+
+// function handleObject(anyObj){
+//     return anyObj.price * anyObj.quantity
+// }
+
+// const output = handleObject(productData);
+// console.log("Final Price is :", output);
 
 
 
