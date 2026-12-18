@@ -443,11 +443,44 @@
 // console.log(name.__proto__);
 
 
+// Level 4: Array & Object Functions
 
+// 16. Calculate Array Sum
+// Create a function that accepts an array of numbers and returns their total sum.
+// Example: [10, 20, 30, 40] → 100
+// Sol : 
+// const myNum = [10, 20, 30, 40];
 
+// function handleArray(anyArray){
+//     return anyArray[0] + anyArray[1] + anyArray[2] + anyArray[3]
+// }
 
+// const output = handleArray(myNum);
+// console.log("Total of Array is :", output);
 
+// 17. Find Array Maximum
+// Create a function that accepts an array and returns its largest number. Do not use loops.
+// Sol :
+// const myArr = [456,294,957,327,532];
 
+// function handleArray(anyArray){
+//     return Math.max(...anyArray)
+// }
+
+// const output = handleArray(myArr);
+// console.log("The Largest Number of Array is :", output);
+
+// 18. Get First Array Element
+// Create a function that accepts an array and returns its first element.
+// Sol :
+// const myArr = [456,294,957,327,532];
+
+// function handleArray(anyArray){
+//     return anyArray[0];
+// }
+
+// const output = handleArray(myArr);
+// console.log("First Element is :", output);
 
 
 
