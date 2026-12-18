@@ -55,11 +55,21 @@
 // console.log("Output is :", output);
 
 
+// ----------------> (IIFE) Immediately Invoke Function Method
 
+// function chai(){
+//     console.log("DB CONNECTER");
+// }
 
+// chai();
 
+// (function chai(){
+//     console.log("DB CONNECTED");
+// })();
 
-
+// ( (name = "Aayush Bhai") => {
+//     console.log("DB CONNECED TWO", name);
+// } )()
 
 
 
