@@ -24,3 +24,43 @@
 //     console.log(`Power is : ${power}`);
 // }
 
+
+// ------------>
+// const balance = 5430;
+
+// if(balance < 500){
+//     console.log("Less than 500");
+// } else if( balance < 700){
+//     console.log("Less than 700");
+// } else if( balance < 1000){
+//     console.log("Less than 1000");
+// } else if(balance == 1000){
+//     console.log("Cureent balance 1000");
+// } else {
+//     console.log(`Current Balance : ${balance}`);
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
