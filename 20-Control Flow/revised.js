@@ -60,36 +60,154 @@
 // ------------------------------------------------------------------------------------->
 // #SWITCH CASE IN JAVASCRIPT ::
 
-const month = Number(prompt("Enter Any Number Here :"))
+// const month = Number(prompt("Enter Any Number Here :"))
 
-switch(month){
-    case 1 : console.log("January");
-    break;
-    case 2 : console.log("Feburary");
-    break;
-    case 3 : console.log("March");
-    break;
-    case 4 : console.log("April");
-    break;
-    case 5 : console.log("May");
-    break;
-    case 6 : console.log("June");
-    break;
-    case 7 : console.log("July");
-    break;
-    case 8 : console.log("August");
-    break;
-    case 9 : console.log("September");
-    break;
-    case 10 : console.log("October");
-    break;
-    case 11 : console.log("November");
-    break;
-    case 12 : console.log("December");
-    break;
-    default : console.log("No Valid Season");
-    break;
-}
+// switch(month){
+//     case 1 : console.log("January");
+//     break;
+//     case 2 : console.log("Feburary");
+//     break;
+//     case 3 : console.log("March");
+//     break;
+//     case 4 : console.log("April");
+//     break;
+//     case 5 : console.log("May");
+//     break;
+//     case 6 : console.log("June");
+//     break;
+//     case 7 : console.log("July");
+//     break;
+//     case 8 : console.log("August");
+//     break;
+//     case 9 : console.log("September");
+//     break;
+//     case 10 : console.log("October");
+//     break;
+//     case 11 : console.log("November");
+//     break;
+//     case 12 : console.log("December");
+//     break;
+//     default : console.log("No Valid Season");
+//     break;
+// }
+
+
+
+
+//  ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// : #TRUTHY AND FALSEY IN JAVASCRIPTV :
+
+// const userEmail = [];
+
+// if(userEmail){
+//     console.log("We got user Email");
+// } else {
+//     console.log("Sorry, User Email Not Found");
+// }
+
+
+// Important Notes ::::::::::::::::::::::::::::::::
+
+// ___________________________
+
+// Falsy Values :
+
+// false
+// 0
+// -0
+// BigInt 0n
+// ""
+// null
+// undefined
+// NaN
+
+// ____________________________
+
+// Truthy Values :
+
+// "0"  // <-- if 0 is inside the String its will be converted into Truthy Value
+// "false" // <-- if false is inside the String its will be converted into Truthy Value
+// " " // <-- if you see a space inside the string it will be the true value
+// []
+// {}
+// function(){} // <-- Emplty Functin is also a truthy value
+
+// ____________________________________________________________
+
+
+
+
+
+// ---------------- its the one way to find your array is Emply or Not :
+// if(userEmail.length === 0){
+//     console.log("Yes its Empty Array");
+// }
+
+// ---------------- its the one way to find your Object is Empty or Not :
+
+// const studentData = {};
+
+// if(Object.keys(studentData).length === 0){
+//     console.log("Its Empty Object");
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
