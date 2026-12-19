@@ -41,6 +41,19 @@
 // }
 
 
+// const userLoggedeIn = true;
+// const debitCard = true;
+// const loggedInFromGoogle = false;
+// const loggedInFromEmail = true;
+
+// if(userLoggedeIn && debitCard){
+//     console.log("Eligile For Shopping");
+// }
+
+// if(loggedInFromGoogle || loggedInFromEmail){
+//     console.log("User LoggedIn");
+// }
+
 
 
 
