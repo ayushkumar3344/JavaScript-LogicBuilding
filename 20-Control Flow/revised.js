@@ -153,6 +153,18 @@
 
 
 
+// Nullish Coalescing Operator (??) :
+// +++++++++++++++++++++++++++++++++++
+
+// Here main focus on Null or Undefined ::
+
+// let val1;
+// // val1 = 45 ?? 67;
+// // val1 = null ?? 50;
+// // val1 = undefined ?? 83;
+// val1 = null ?? 45 ?? 29 ?? 100 ?? undefined
+// console.log("Value is :", val1);
+
 
 
 
