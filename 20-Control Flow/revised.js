@@ -167,11 +167,20 @@
 
 
 
+// Ternanry Operator (??) :
+// +++++++++++++++++++++++++++++++++++
 
+// condition ? true : false
 
+// -------------------------------------------------
+// const userAge = 43;
+// const output = userAge >= 18 ? "You can Vote" : "Yor are Underage , Vote Next Time"
+// console.log("Ouput Message is :", output);
 
-
-
+// -------------------------------------------------
+// const icecreamPrice = 250;
+// const output = icecreamPrice >= 100 ? "Out of Budget" : "Yes it in Budget"
+// console.log("Final Answer is :", output);
 
 
 
