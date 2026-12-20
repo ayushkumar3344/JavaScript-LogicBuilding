@@ -885,15 +885,42 @@
 
 // Level 1: Beginner (1–5)
 
+// 1. Print Numbers: Write a program to print numbers from 1 to 10 using a for loop.
+// Sol : 
+// for (let i = 1; i <= 10; i++) {
+//     console.log(i);
+// }
 
+// 2. Reverse Counting: Print numbers from 20 to 1.
+// Sol :
+// for (let i = 20; i >= 1; i--) {
+//     console.log(i);
+// }
 
+// 3.Even Numbers: Print all even numbers between 1 and 50.
+// Sol : 
+// for (let i = 1; i <= 50; i++) {
+//     if(i % 2 == 0){
+//         console.log("Even Numbers Are :", i);
+//     }
+// }
 
+// 4.Odd Numbers: Print all even numbers between 1 and 50.
+// Sol :
+// for (let i = 1; i <= 50; i++) {
+//     if(i % 2 != 0){
+//         console.log(i);
+//     }
+// } 
 
+// 5. Sum of Numbers: Calculate the sum of all numbers from 1 to 100.
+// Sol :
+// let total = 0; 
+// for (let i = 0; i <= 100; i++) {
+//     total = total + i;
+// }
 
-
-
-
-
+// console.log("Total Value is :", total);
 
 
 
