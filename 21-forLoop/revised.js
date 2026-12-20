@@ -21,6 +21,14 @@
 // }
 
 
+// Now Doing For Loop with Array ::
+
+// const myArray = ["Ayush", "Rishav", "Goutam", "Priya", "Mahesh", "Shivam"];
+
+// for (let i = 0; i < myArray.length; i++) {
+//     const names = myArray[i];
+//     console.log(names);
+// }
 
 
 
