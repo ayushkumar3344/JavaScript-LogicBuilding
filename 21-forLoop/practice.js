@@ -1,5 +1,7 @@
 // #Practice Examples --->
 
+// const { use } = require("react");
+
 
 // --------------------------->
 // 🟢 Level 1 — Basic Logic
@@ -924,12 +926,65 @@
 
 
 
+// Level 2: Intermediate (6–10) ::
 
+// 6. Multiplication Table: Take a number from the user and print its multiplication table up to 10.
+// Sol :
+// const userNum = Number(prompt("If you want the multiple of any number please type that number here :"));
 
+// for (let i = 1; i <= 10 ; i++) {
+//     console.log(`${userNum} * ${i} = ${userNum * i}`);
+// }
 
+// 7.Factorial: Calculate the factorial of a given number.
+// Example: 5! = 120
+// Sol :
+// let num = Number(prompt("If you want the factorial of any number please that number type here :"));
+// let factorial = 1;
 
+// for(let i=1 ; i<= num ; i++){
+//     factorial = factorial * i;
+// }
 
+// console.log("Factorials are :", factorial);
 
+// 8. Count Digits: Count how many digits are present in a given positive integer.
+// Example: 45678 → 5 digits
+// Sol :
+// let num = 45678;
+// let count = 0;
+
+// for (; num > 0; num = Math.floor(num / 10)) {
+//     count++;
+// }
+
+// console.log(count); // 5
+
+// 9. Sum of Even Numbers: Calculate the sum of all even numbers between 1 and 100.
+// Sol : 
+// let total = 0;
+
+// for (let i = 1; i <= 100 ; i++) {
+//     if(i % 2 == 0){
+//         total = total + i;
+//     }
+// }
+
+// console.log(`Total of Even Numbers Are : ${total}`);
+
+// 10. 10. Find Maximum: Find the largest number from an array using a for loop.
+// Example: [12, 45, 7, 89, 23] → 89
+// Sol :
+// const myArr =  [12, 45, 7, 89, 23];
+// let largest = myArr[0];
+
+// for (let i = 0; i < myArr.length; i++) {
+//     if(myArr[i] > largest){
+//         largest = myArr[i];
+//     }
+// }
+
+// console.log(`Largest Value of the given array is : ${largest} `);
 
 
 
