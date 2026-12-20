@@ -27,9 +27,19 @@
 
 // Do-While Loop ::
 
+// let i = 1;
 
+// do{
+//     console.log(`Value of I is ${i}`)
+//     i = i + 1
+// }while(i <= 10);
 
+// let i = 11;
 
+// do{
+//     console.log(`Value of I is ${i}`);
+//     i = i + 1;
+// }while(i <= 10);
 
 
 
