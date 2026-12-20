@@ -987,9 +987,21 @@
 // console.log(`Largest Value of the given array is : ${largest} `);
 
 
+// Level 3: Advanced (11–15)
 
+// 11. Print Star Pattern Using Nested For Loop
+// Sol : 
 
+// for (let i = 1; i <= 5; i++) {
 
+//     let pattern = "";
+
+//     for (let j = 1; j <= i; j++) {
+//         pattern += "*";
+//     }
+
+//     console.log(pattern);
+// }
 
 
 
