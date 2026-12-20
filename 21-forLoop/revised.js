@@ -32,7 +32,31 @@
 
 
 
+// --- Useful Keywords of Loops In JavaScript ::
+// ______________________________________________
 
+// 1> Break;
+// 2> Continue;
+
+
+// Break Usage -->
+// for (let i = 1; i <= 20; i++) {
+//     if(i == 5){
+//         console.log('5 is Detected');
+//         break;
+//     }
+//     console.log(`Number : ${i}`);
+// }
+
+// Continue Usage -->
+// Break Usage -->
+for (let i = 1; i <= 20; i++) {
+    if(i == 5){
+        console.log('5 is Detected');
+        continue;
+    }
+    console.log(`Number : ${i}`);
+}
 
 
 
