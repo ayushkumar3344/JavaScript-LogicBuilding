@@ -50,13 +50,13 @@
 
 // Continue Usage -->
 // Break Usage -->
-for (let i = 1; i <= 20; i++) {
-    if(i == 5){
-        console.log('5 is Detected');
-        continue;
-    }
-    console.log(`Number : ${i}`);
-}
+// for (let i = 1; i <= 20; i++) {
+//     if(i == 5){
+//         console.log('5 is Detected');
+//         continue;
+//     }
+//     console.log(`Number : ${i}`);
+// }
 
 
 
