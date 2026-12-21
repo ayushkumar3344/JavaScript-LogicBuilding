@@ -155,18 +155,61 @@
 // Part 1: While Loop (Questions 1–10)
 // ---->
 
+// Q1. Print Numbers
+// Write a program to print numbers from 1 to 10 using a while loop.
+// Sol :
+// let i = 1;
 
+// while(i <= 10){
+//     console.log("Numbers Are :", i);
+//     i = i + 1
+// }
 
+// Q2. Reverse Counting
+// Print numbers from 10 to 1 using a while loop.
+// Sol : 
+// let i = 10;
 
+// while( i >= 1){
+//     console.log( i);
+//     i--
+// }
 
+// Q3. Even Numbers
+// Print all even numbers between 1 and 50.
+// Sol : 
+// let i = 1;
 
+// while(i <= 50){
+//     if(i % 2 == 0){
+//         console.log(`Even Number ${i}`);
+//     }
+//     i++;
+// }
 
+// Q4. Odd Numbers
+// Print all odd numbers between 1 and 30.
+// Sol : 
+// let i = 1;
+// while(i <= 30){
+//     if(i % 2 !== 0){
+//         console.log(i);
+//     }
+//     i++;
+// }
 
+// Q5. Sum of Numbers
+// Calculate the sum of numbers from 1 to 100.
+// Sol : 
+// let i = 1;
+// let total = 0;
 
+// while(i <= 100){
+//     total = total + i;
+//     i++
+// }
 
-
-
-
+// console.log("Total is :", total);
 
 
 
