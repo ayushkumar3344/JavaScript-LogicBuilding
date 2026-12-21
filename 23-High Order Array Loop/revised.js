@@ -82,16 +82,56 @@
 
 
 
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// ----------------------------------------------------------------------->
 
 
+const coding = ["JavaScript", "Python", "Ruby", "React", "MongoDB", "Node"];
+
+// ---> 1st Way
+// coding.forEach( (item) => {
+//     console.log(item);
+// })
+
+// ---> 2nd Way
+// function mydata(item){
+//     console.log(item);
+// }
+
+// coding.forEach(mydata)
+
+// ---> 3rd Way
+// coding.forEach( (item, index, arr) => {
+//     console.log(item, index, arr);
+// })
 
 
+// ---> 4th Way 
+// const students = [
+//     {
+//         id: 1,
+//         name: "Ayush",
+//         age: 22,
+//         course: "MCA"
+//     },
+//     {
+//         id: 2,
+//         name: "Rahul",
+//         age: 23,
+//         course: "BCA"
+//     },
+//     {
+//         id: 3,
+//         name: "Aman",
+//         age: 21,
+//         course: "B.Tech"
+//     }
+// ];
 
-
-
-
-
-
+// students.forEach((item) => {
+//     console.log("Name :", item.name);
+//     console.log("Course :", item.course);
+// })
 
 
 
