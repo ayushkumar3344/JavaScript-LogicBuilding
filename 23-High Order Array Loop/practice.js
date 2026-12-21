@@ -610,6 +610,104 @@
 
 
 
+// +++++++++++++++++++++++
+// Practicing Mode :
+
+
+// const fruitNames = ["Apple", "Mango", "Bnana", "PineApple", "Graphes", "Orange"];
+
+// for (const fruit of fruitNames) {
+//     if(fruit === 'Mango'){
+//         console.log("Mango Detected");
+//         continue;
+//     }
+//     console.log(fruit);
+// }
+
+// const studentData = {
+//     fullName : "Suresh Yadav",
+//     age : 34,
+//     emailID : "siresh881@gmail.com",
+//     profession : "Software Engineeer"
+// }
+
+// for(const detail in studentData){
+//     console.log(studentData[detail]);   
+// }
+
+
+// const fruitNames = ["Apple", "Mango", "Bnana", "PineApple", "Graphes", "Orange"];
+
+// for (const data in fruitNames) {
+//     console.log(fruitNames[data]);
+// }
+
+
+// const coureName = "Becholars in Computer Application";
+
+// for(const letter in coureName){
+//     console.log(coureName[letter]);
+// }
+
+
+
+// -------------------------------------
+// -------------> ForEach <-------------
+
+// const Languages = ["English", "Russian", "France", "Italy", "Germany", "Canadian", "Urdu"];
+
+// Languages.forEach( (name) => {
+//     console.log(name);
+// })
+
+// Languages.forEach( (name,index,arr) => {
+//     console.log(name,index,arr);
+// })
+
+
+// Now How I Use ForEach Loop in Array are :
+
+// const students = [
+//     {
+//         id: 1,
+//         name: "Ayush",
+//         age: 22,
+//         course: "MCA"
+//     },
+//     {
+//         id: 2,
+//         name: "Rahul",
+//         age: 23,
+//         course: "BCA"
+//     },
+//     {
+//         id: 3,
+//         name: "Aman",
+//         age: 21,
+//         course: "B.Tech"
+//     }
+// ];
+
+// students.forEach( (data) => {
+//     console.log(data.name , data.age);
+// })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
