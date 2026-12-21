@@ -211,10 +211,20 @@
 
 // console.log("Total is :", total);
 
+// Q6. Multiplication Table
+// Take a number and print its multiplication table up to 10.
+// Sol :
+// let i = 1;
+// let userNum = Number(prompt("If you want the multiple of Any number please typed here :"));
+
+// while(i <= 10){
+//     console.log(`${userNum} * ${i} = ${userNum * i}`);
+//     i++; 
+// }
 
 
-
-
+// Part 2: Do-While Loop Solutions (11–20)
+// ------------------>
 
 
 
