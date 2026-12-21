@@ -226,16 +226,39 @@
 // Part 2: Do-While Loop Solutions (11–20)
 // ------------------>
 
+// Q11. Print Numbers
+// Print numbers from 1 to 20 using a do-while loop.
+// Sol :
+// let i = 1;
 
+// do{
+//     console.log(i);
+//     i++;
+// }while(i<=10)
 
+// Q12. Reverse Counting
+// Print numbers from 20 to 1 using a do-while loop.
+// Sol :
+// let i =10;
+// do{
+//     console.log("Reverse Num", i);
+//     i--;
+// }while(i>=1)
 
+// Q13. Sum of Even Numbers
+// Calculate the sum of all even numbers between 1 and 50.
+// Sol :
+// let i = 1;
+// let total = 0;
 
+// do{
+//     if(i % 2 === 0){
+//         total = total + i;
+//     }
+//     i++;
+// }while(i<=50);
 
-
-
-
-
-
+// console.log("Total is :", total);
 
 
 
