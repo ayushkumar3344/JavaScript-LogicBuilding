@@ -147,8 +147,13 @@
 // }
 
 
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// While or Do-While Problem Solving Examples :-->
 
 
+
+// Part 1: While Loop (Questions 1–10)
+// ---->
 
 
 
