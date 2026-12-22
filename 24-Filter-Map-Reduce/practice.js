@@ -894,28 +894,63 @@
 // console.log("New Object is :", output);
 
 
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// ----------------->> Reduce Method Problem Solving Examples :::
 
 
+// JavaScript reduce() – 15 Practice Questions
+// ----------------->
 
 
+// Level 1: Beginner
 
 
+// 1. Calculate Total Sum
+// Use reduce() to calculate the sum of all numbers in the array.
+// Sol :
+// let numbers = [10, 20, 30, 40, 50];
+// const output = numbers.reduce( (acc, curr) => {
+//     return acc + curr;
+// }, 0)
+// console.log("Total is :", output);
 
+// 2. Calculate Average
+// Find the average of all numbers using reduce().
+// Sol :
+// let numbers = [10, 20, 30, 40, 50];
+// const output = numbers.reduce( (acc, curr) => {
+//     return acc + curr;
+// }, 0)
 
+// const average = output / numbers.length;
+// console.log("Average of Array is :", average);
 
+// 3. Find Maximum Number
+// Find the largest number in the array using reduce().
+// Sol :
+// let numbers = [10, 20, 30, 40, 50];
+// const output = numbers.reduce( (acc, curr) => {
+//     return curr > acc ? curr : acc;
+// }, numbers[0])
+// console.log("Highest Value is :", output);
 
+// 4. Find Minimum Number
+// Find the smallest number in the array using reduce().
+// Sol :
+// let numbers = [10, 20, 30, 40, 50];
+// const output = numbers.reduce( (acc, curr) => {
+//     return curr < acc ? curr : acc
+// }, numbers[0])
+// console.log("Smallest Value is :", output);
 
-
-
-
-
-
-
-
-
-
-
-
+// 5. Count Total Elements
+// Count the total number of elements using reduce().
+// Sol :
+// let numbers = [10, 20, 30, 40, 50];
+// const output = numbers.reduce( (acc,curr) => {
+//     return acc + 1 
+// }, 0)
+// console.log("Total Length is :", output);
 
 
 
