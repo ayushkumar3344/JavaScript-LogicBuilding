@@ -764,16 +764,48 @@
 // ------------>
 
 
+// JavaScript Map() – 10 Practice Questions
+
+// 1. Double Each Number
+// Question: Given an array of numbers, create a new array where every number is multiplied by 2.
+// Sol :
+// let numbers = [2, 4, 6, 8, 10];
+
+// const output = numbers.map( (num) => {
+//     return num * 2;
+// })
+// console.log("Multiples of 2 Are :", output);
 
 
+// 2. Square Each Number
+// Question: Create a new array containing the square of every number.
+// Sol :
+// let numbers = [2, 3, 4, 5, 6];
+
+// const output = numbers.map( (num) => {
+//     return num * num;
+// })
+// console.log("Square of Every Numbers Are :", output);
 
 
+// 3. Convert Names to Uppercase
+// Question: Convert every name in the array into uppercase letters.
+// Sol :
+// let names = ["ayush", "rahul", "rohit", "aman"];
+// const output = names.map( (name) => {
+//     return name.toUpperCase();
+// })
+// console.log("Uppercase Letters Are :", output);
 
 
-
-
-
-
+// 4. Add 10 to Each Number
+// Question: Add 10 to every number in the given array.
+// Sol :
+// let numbers = [5, 10, 15, 20];
+// const output = numbers.map((num) => {
+//     return num + 10;
+// })
+// console.log("New Array is :", output);
 
 
 
