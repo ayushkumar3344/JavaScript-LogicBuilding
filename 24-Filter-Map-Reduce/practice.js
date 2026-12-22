@@ -849,15 +849,49 @@
 // console.log("Output is :", output);
 
 
+// 8. Convert Celsius to Fahrenheit
+// Question: Convert every temperature from Celsius to Fahrenheit.
+// Sol :
+// let celsius = [0, 10, 20, 30, 40];
+// const output = celsius.map( (num) => {
+//     return (num * 9/5) + 32
+// })
+// console.log("Result is :", output);
 
 
+// 9. Add Bonus to Employee Salaries
+// Question: Increase every employee's salary by ₹5,000 and return updated employee objects.
+// Sol :
+// let employees = [
+//     { name: "Ayush", salary: 20000 },
+//     { name: "Rahul", salary: 25000 },
+//     { name: "Aman", salary: 30000 }
+// ];
+
+// const output = employees.map( (data) => {
+//     return data.salary + 5000;
+// })
+
+// console.log("Output is :", output);
 
 
+// 10. Add Status to Students
+// Question: Given an array of students, create a new array of objects containing their name and a status of "Active".
+// Sol :
+// let students = [
+//     { id: 1, name: "Ayush" },
+//     { id: 2, name: "Rahul" },
+//     { id: 3, name: "Aman" }
+// ];
 
-
-
-
-
+// const output = students.map( (detail) => {
+//     return {
+//         id : detail.id,
+//         name : detail.name,
+//         status : "Active"
+//     }
+// })
+// console.log("New Object is :", output);
 
 
 
