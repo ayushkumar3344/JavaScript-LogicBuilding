@@ -807,14 +807,46 @@
 // })
 // console.log("New Array is :", output);
 
+// 5. Extract Person Names
+// Question: Given an array of objects, create a new array containing only the names.
+// Sol :
+// let users = [
+//     { id: 1, name: "Ayush", age: 22 },
+//     { id: 2, name: "Rahul", age: 24 },
+//     { id: 3, name: "Aman", age: 21 }
+// ];
+// const output = users.map( (data) => {
+//     return data.name
+// })
+// console.log("Those Names are :", output);
 
 
+// 6. Calculate Discounted Prices
+// Question: Reduce every product price by 10% and return the updated prices.
+// Sol :
+// let prices = [1000, 2000, 3000, 4000];
+// const output = prices.map( (num) => {
+//     let discount = num * 10 / 100;
+//     let finalprize = num - discount;
+//     return finalprize;
+// })
+// console.log("Final Prize is :", output);
 
 
+// 7. Extract Product Names
+// Question: Given an array of products, return a new array containing only product names.
+// Sol :
+// let products = [
+//     { id: 1, product: "Laptop", price: 50000 },
+//     { id: 2, product: "Mobile", price: 20000 },
+//     { id: 3, product: "Tablet", price: 15000 }
+// ];
 
+// const output = products.map( (data) => {
+//     return data.product;
+// })
 
-
-
+// console.log("Output is :", output);
 
 
 
