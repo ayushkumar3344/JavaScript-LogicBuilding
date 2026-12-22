@@ -571,24 +571,66 @@
 
 
 
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// ----------------->>  Filter Method Problem Solving Examples :::
 
 
+// Level 1: Basic Questions
 
 
+// 1. Filter Even Numbers
+// Create an array of numbers and use filter() to get only even numbers.
+// Sol :
+// const myArray = [ 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];
+
+// const output = myArray.filter( (num) => {
+//     return num % 2 == 0
+// })
+
+// console.log("Even numbers are :", output);
 
 
+// 2. Filter Odd Numbers
+// Get all odd numbers from the given array.
+// Sol :
+// let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+// const output = numbers.filter( (num) => {
+//     return num % 2 !== 0
+// })
+
+// console.log("ODD Numbers are :", output);
 
 
+// 3. Filter Numbers Greater Than 50
+// Get all numbers greater than 50.
+// Sol :
+// let numbers = [10, 55, 30, 80, 45, 100, 65];
+// const output = numbers.filter((num) => {
+//     return num > 50;
+// })
+
+// console.log("Numbers Greater than 5 Are", output);
 
 
+// 4. Filter Numbers Less Than 100
+// Get all numbers smaller than 100.
+// Sol :
+// let numbers = [50, 120, 80, 200, 90, 150];
+// const output = numbers.filter((num) => {
+//     return num < 100;
+// })
+// console.log("Numbers Less Than 100 Are", output);
 
 
-
-
-
-
-
-
+// 5. Filter Positive Numbers
+// Get only positive numbers from the array.
+// Sol :
+// let numbers = [-10, 20, -30, 40, 0, 50];
+// const output = numbers.filter((num) => {
+//     return num > 0
+// })
+// console.log("Positive Numbers Are ;", output);
 
 
 
