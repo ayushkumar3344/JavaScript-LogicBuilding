@@ -683,12 +683,79 @@
 // console.log("Less Prices Are :", output);
 
 
+// Level 3: Array of Objects
 
+// 11. Filter Students Above 18.
+// Sol :
+// let students = [
+//     { name: "Ayush", age: 22 },
+//     { name: "Rahul", age: 17 },
+//     { name: "Aman", age: 20 },
+//     { name: "Rohit", age: 16 }
+// ];
+// const output = students.filter( (data) => {
+//     return data.age > 18 
+// })
 
+// console.log("Above Than 18 Are ;", output);
 
+// 12. Filter Employees With Salary Above 30000
+// Sol :
+// let employees = [
+//     { name: "Aman", salary: 25000 },
+//     { name: "Rahul", salary: 40000 },
+//     { name: "Ayush", salary: 50000 },
+//     { name: "Rohit", salary: 20000 }
+// ];
 
+// const output = employees.filter( (data) => {
+//     return data.salary > 30000;
+// })
+// console.log("Higher Salary Are :", output);
 
+// 13. Filter Available Products
+// Get products where inStock is true.
+// Sol :
+// let products = [
+//     { name: "Laptop", inStock: true },
+//     { name: "Mobile", inStock: false },
+//     { name: "Keyboard", inStock: true },
+//     { name: "Mouse", inStock: false }
+// ];
 
+// const output = products.filter( (detail) => {
+//     return detail.inStock == true;
+// })
+// console.log("Present Data is :", output);
+
+// 14. Filter Students Who Scored Above 75
+// Sol :
+// let students = [
+//     { name: "Ayush", marks: 85 },
+//     { name: "Rahul", marks: 65 },
+//     { name: "Aman", marks: 90 },
+//     { name: "Rohit", marks: 70 },
+//     { name: "Karan", marks: 80 }
+// ];
+// const output = students.filter( (data) => {
+//     return data.marks > 75;
+// })
+// console.log("Outputs are :", output);
+
+// 15. Filter Expensive Products
+// Get products whose prices are greater than ₹5000.
+// Sol :
+// let products = [
+//     { name: "Laptop", price: 45000 },
+//     { name: "Mouse", price: 500 },
+//     { name: "Mobile", price: 15000 },
+//     { name: "Keyboard", price: 2000 },
+//     { name: "Tablet", price: 12000 }
+// ];
+// const output = products.filter( (data) => {
+//     return data.price > 5000;
+// })
+// console.log("Prices Greater Than 5000 are :", output);
 
 
 
