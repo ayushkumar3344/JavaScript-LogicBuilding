@@ -1042,4 +1042,153 @@
 // console.log(total); // 8500
 
 
+// ------------------------------>
+// Array for Questions 11–15:
+
+
+// 11. Calculate Total Marks
+// Calculate the total marks obtained by all students.
+// Sol :
+// let students = [
+//     { name: "Rahul", marks: 85 },
+//     { name: "Aman", marks: 70 },
+//     { name: "Priya", marks: 95 },
+//     { name: "Simran", marks: 60 },
+//     { name: "Karan", marks: 80 }
+// ];
+
+// const output = students.reduce( (acc, curr) => {
+//     return acc + curr.marks
+// }, 0)
+
+// console.log("Total Matks is :", output);
+
+
+// 12. Find Topper Student
+// Find the student who scored the highest marks.
+// Sol :
+// let students = [
+//     { name: "Rahul", marks: 85 },
+//     { name: "Aman", marks: 70 },
+//     { name: "Priya", marks: 95 },
+//     { name: "Simran", marks: 60 },
+//     { name: "Karan", marks: 80 }
+// ];
+
+// const output = students.reduce( (acc,curr) => {
+//     return curr.marks > acc ? curr : acc;
+// }, students[0].marks)
+
+// console.log("Highest Marks are :", output);
+
+
+// 13. Count Passed Students
+// Count students who scored 70 or more marks.
+// Sol :
+// let students = [
+//     { name: "Rahul", marks: 85 },
+//     { name: "Aman", marks: 70 },
+//     { name: "Priya", marks: 95 },
+//     { name: "Simran", marks: 60 },
+//     { name: "Karan", marks: 80 }
+// ];
+
+// const result = students.reduce( (acc,curr) => {
+//     if(curr.marks >= 70){
+//         return acc + 1;
+//     } 
+//     return acc;
+// }, 0)
+
+// console.log("Students Are :", result);
+
+
+// 14. Create Name List
+// Use reduce() to create an array containing only student names.
+// Sol : 
+// let students = [
+//     { name: "Rahul", marks: 85 },
+//     { name: "Aman", marks: 70 },
+//     { name: "Priya", marks: 95 },
+//     { name: "Simran", marks: 60 },
+//     { name: "Karan", marks: 80 }
+// ];
+
+// let result = students.reduce( (acc, curr) => {
+//     acc.push(curr.name)
+
+//     return acc;
+// }, [])
+
+// console.log("Name sare :", result);
+
+
+// 15. Group Students by Result
+// Use reduce() to group students into Passed and Failed categories.
+// Passing marks: 70
+// Sol : 
+// let students = [
+//     { name: "Rahul", marks: 85 },
+//     { name: "Aman", marks: 70 },
+//     { name: "Priya", marks: 95 },
+//     { name: "Simran", marks: 60 },
+//     { name: "Karan", marks: 80 }
+// ];
+
+// const result = students.reduce( (acc, curr) => {
+//     if(curr.marks >= 70){
+//       acc.Passed.push(curr.name)
+//     } else {
+//         acc.Fail.push(curr.name);
+//     }
+//     return acc;
+// },{
+//     Passed : [],
+//     Fail : []
+// }) 
+
+// console.log(result);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
