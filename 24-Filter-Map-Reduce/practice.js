@@ -953,21 +953,93 @@
 // console.log("Total Length is :", output);
 
 
+// Array for Questions 6–10:
+// -------->
 
+// 6. Calculate Total Cart Value
+// Calculate the total shopping amount using price and quantity.
+// Sol :
+// let cart = [
+//     { name: "Shoes", price: 2000, quantity: 2 },
+//     { name: "T-Shirt", price: 500, quantity: 3 },
+//     { name: "Jeans", price: 1500, quantity: 1 },
+//     { name: "Watch", price: 3000, quantity: 2 }
+// ];
 
+// const output = cart.reduce( (acc,curr) => {
+//     return acc + (curr.price * curr.quantity)
+// }, 0)
 
+// console.log("Total is :", output);
 
+// 7. Calculate Total Quantity
+// Find the total number of products purchased.
+// Sol :
+// let cart = [
+//     { name: "Shoes", price: 2000, quantity: 2 },
+//     { name: "T-Shirt", price: 500, quantity: 3 },
+//     { name: "Jeans", price: 1500, quantity: 1 },
+//     { name: "Watch", price: 3000, quantity: 2 }
+// ];
 
+// const output = cart.reduce( (acc,curr) => {
+//     return acc + curr.quantity;
+// }, 0)
 
+// console.log("Total Number of Product are :", output);
 
+// 8. Calculate Average Product Price
+// Calculate the average price of all products.
+// Sol :
+// let cart = [
+//     { name: "Shoes", price: 2000, quantity: 2 },
+//     { name: "T-Shirt", price: 500, quantity: 3 },
+//     { name: "Jeans", price: 1500, quantity: 1 },
+//     { name: "Watch", price: 3000, quantity: 2 }
+// ];
 
+// const output = cart.reduce( (acc,curr) => {
+//     return acc + curr.price;
+// }, 0)
 
+// const average = output / cart.length
+// console.log("Average Price is :", average);
 
+// 9. Find Most Expensive Product
+// Find the product with the highest price using reduce().
+// Sol :
+// let cart = [
+//     { name: "Shoes", price: 2000, quantity: 2 },
+//     { name: "T-Shirt", price: 500, quantity: 3 },
+//     { name: "Jeans", price: 1500, quantity: 1 },
+//     { name: "Watch", price: 3000, quantity: 2 }
+// ];
 
+// let expencive = cart.reduce( (acc,curr) => {
+//     return curr.price > acc.price ? curr : acc
+// })
 
+// console.log("Expencive Price is :", expencive);
 
+// 10. Calculate Total Items Cost
+// Calculate the total cost of products where quantity is greater than 1.
+// Sol :
+// let cart = [
+//     { name: "Shoes", price: 2000, quantity: 2 },
+//     { name: "T-Shirt", price: 500, quantity: 3 },
+//     { name: "Jeans", price: 1500, quantity: 1 },
+//     { name: "Watch", price: 3000, quantity: 2 }
+// ];
 
+// let total = cart.reduce((acc, curr) => {
+//     if (curr.quantity > 1) {
+//         return acc + (curr.price * curr.quantity);
+//     }
 
+//     return acc;
+// }, 0);
+
+// console.log(total); // 8500
 
 
 
