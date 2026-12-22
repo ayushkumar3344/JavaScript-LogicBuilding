@@ -183,13 +183,153 @@
 
 
 
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// =======================================================================================
 
 
+// reduced()
+ 
+// const myNum = [1,2,3];
+
+// const output = myNum.reduce( (acc, curr) => {
+//     console.log(`acc value : ${acc} & curr value : ${curr}`); 
+//     return acc + curr;
+// }, 0 )
+
+// console.log("Total is :", output);
 
 
+// --------------------------------------------------->
+
+// const shoppingProducts = [
+//   {
+//     id: 101,
+//     productName: "Laptop",
+//     category: "Electronics",
+//     brand: "HP",
+//     price: 55000,
+//     quantity: 2,
+//     discount: 10,
+//     rating: 4.5,
+//     inStock: true,
+//     color: "Silver"
+//   },
+//   {
+//     id: 102,
+//     productName: "Smartphone",
+//     category: "Electronics",
+//     brand: "Samsung",
+//     price: 30000,
+//     quantity: 3,
+//     discount: 15,
+//     rating: 4.7,
+//     inStock: true,
+//     color: "Black"
+//   },
+//   {
+//     id: 103,
+//     productName: "T-Shirt",
+//     category: "Clothing",
+//     brand: "Nike",
+//     price: 1500,
+//     quantity: 5,
+//     discount: 20,
+//     rating: 4.2,
+//     inStock: true,
+//     color: "White"
+//   },
+//   {
+//     id: 104,
+//     productName: "Shoes",
+//     category: "Footwear",
+//     brand: "Adidas",
+//     price: 4500,
+//     quantity: 2,
+//     discount: 25,
+//     rating: 4.6,
+//     inStock: false,
+//     color: "Blue"
+//   },
+//   {
+//     id: 105,
+//     productName: "Headphones",
+//     category: "Electronics",
+//     brand: "Sony",
+//     price: 3500,
+//     quantity: 4,
+//     discount: 10,
+//     rating: 4.4,
+//     inStock: true,
+//     color: "Black"
+//   },
+//   {
+//     id: 106,
+//     productName: "Jeans",
+//     category: "Clothing",
+//     brand: "Levis",
+//     price: 2500,
+//     quantity: 3,
+//     discount: 30,
+//     rating: 4.1,
+//     inStock: true,
+//     color: "Blue"
+//   },
+//   {
+//     id: 107,
+//     productName: "Watch",
+//     category: "Accessories",
+//     brand: "Fossil",
+//     price: 8000,
+//     quantity: 1,
+//     discount: 12,
+//     rating: 4.8,
+//     inStock: true,
+//     color: "Brown"
+//   },
+//   {
+//     id: 108,
+//     productName: "Backpack",
+//     category: "Accessories",
+//     brand: "Puma",
+//     price: 2200,
+//     quantity: 6,
+//     discount: 18,
+//     rating: 4.3,
+//     inStock: false,
+//     color: "Black"
+//   },
+//   {
+//     id: 109,
+//     productName: "Smart TV",
+//     category: "Electronics",
+//     brand: "LG",
+//     price: 42000,
+//     quantity: 2,
+//     discount: 20,
+//     rating: 4.6,
+//     inStock: true,
+//     color: "Black"
+//   },
+//   {
+//     id: 110,
+//     productName: "Perfume",
+//     category: "Beauty",
+//     brand: "Dior",
+//     price: 6500,
+//     quantity: 3,
+//     discount: 15,
+//     rating: 4.9,
+//     inStock: true,
+//     color: "Transparent"
+//   }
+// ];
 
 
+// const output = shoppingProducts.reduce( (acc , item) => {
+//     return acc + item.price;
+// } , 0);
 
+// console.log("Total Price is :", output);
 
 
 
