@@ -633,18 +633,54 @@
 // console.log("Positive Numbers Are ;", output);
 
 
+// Level 2: String-Based Questions
+
+// 6. Filter Names Starting With A
+// Get all names that start with the letter A.
+// Sol :
+// let names = ["Ayush", "Rahul", "Aman", "Rohit", "Ankit"];
+// const output = names.filter((word) => {
+//     return word.startsWith('A')
+// })
+// console.log("First Letter Start with A are :", output);
 
 
+// 7. Filter Names With More Than 5 Characters
+// Sol :
+// let names = ["Ram", "Ayush", "Rahul", "Alexander", "John"];
+// const output = names.filter((name) => {
+//     return name.length > 5
+// })
+// console.log("Names Character Less Than 5 Are :", output);
 
 
+// 8. Filter Words Containing the Letter 'a'
+// Sol :
+// let words = ["apple", "mango", "grapes", "kiwi", "orange"];
+// const output = words.filter((find) => {
+//     return find.includes('a')
+// })
+// console.log("The fruits that include A are :", output);
 
 
+// 9. Filter Students Who Passed
+// Get students who scored 40 or more marks.
+// Sol :
+// let marks = [25, 45, 60, 30, 80, 35, 90];
+// const output = marks.filter((num) => {
+//     return num > 40
+// })
+
+// console.log("Passed Student Numbers Are :", output);
 
 
-
-
-
-
+// 10. Filter Products Below ₹1000
+// Sol :
+// let prices = [500, 1500, 800, 2000, 999, 300];
+// const output = prices.filter((num) => {
+//     return num <= 1000;
+// })
+// console.log("Less Prices Are :", output);
 
 
 
