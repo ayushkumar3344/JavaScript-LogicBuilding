@@ -147,8 +147,37 @@
 
 
 
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// =======================================================================================
 
 
+// Map() 
+
+// const myNumbers = [0,1,2,3,4,5,6,7,8,9,10];
+
+// const output = myNumbers.map((num) => {
+//     return num + 10;
+// })
+// console.log("New Array is :", output);
+
+// Chaining Using map or Filter -->
+
+// const myNumbers = [0,1,2,3,4,5,6,7,8,9,10];
+// const output = myNumbers
+// .map( (num) => {
+//     return num + 20;
+// })
+// .map( (num) => {
+//     return num * 3;
+// })
+// .map( (num) => {
+//     return num.toFixed(2);
+// })
+// .filter( (num) => {
+//     return num > 80
+// })
+
+// console.log("New Array Is :", output);
 
 
 
