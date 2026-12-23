@@ -56,17 +56,17 @@ const parent = document.querySelector('.parent');
 // DOM (Document Object Model) --> 
 
 
-const addLanguage = (language) => {
-    const li = document.createElement('li');
-    li.innerHTML = `${language}`
-    const parentEl = document.querySelector('.language')
-    parentEl.appendChild(li)
-}
+// const addLanguage = (language) => {
+//     const li = document.createElement('li');
+//     li.innerHTML = `${language}`
+//     const parentEl = document.querySelector('.language')
+//     parentEl.appendChild(li)
+// }
 
-addLanguage('Python')
-addLanguage('C++')
-addLanguage('Ruby')
-addLanguage('React Native')
+// addLanguage('Python')
+// addLanguage('C++')
+// addLanguage('Ruby')
+// addLanguage('React Native')
 
 
 
@@ -79,8 +79,8 @@ addLanguage('React Native')
 
 
 // Remove -->
-const ruby = document.querySelectorAll('li')
-ruby[1].remove()
+// const ruby = document.querySelectorAll('li')
+// ruby[1].remove()
 
 
 
