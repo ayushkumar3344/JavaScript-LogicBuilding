@@ -71,10 +71,16 @@ addLanguage('React Native')
 
 
 // Edit -->
+// const secondChild = document.querySelectorAll('li');
+// // console.log(secondChild[1].innerHTML = "Node JavaScript");
+// const newLi = document.createElement('li');
+// newLi.innerText = "Mojo"
+// secondChild[1].replaceWith(newLi)
 
 
-
-
+// Remove -->
+const ruby = document.querySelectorAll('li')
+ruby[1].remove()
 
 
 
