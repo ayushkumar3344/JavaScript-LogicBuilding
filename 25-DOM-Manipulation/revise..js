@@ -37,8 +37,18 @@ const parent = document.querySelector('.parent');
 // Now I Create the Element Using Javascript Only ::
 // --->
 
+// const div = document.createElement('div');
+// console.log(div);
 
+// div.className = "main"
+// div.id = Math.floor(Math.random() * 10 + 1)
+// div.setAttribute("title","generated-title")
+// div.style.backgroundColor = "green";
+// div.style.padding = "20px";
+// div.innerText = "Hello, AyushBhai"
+// div.style.borderRadius = '20px';
 
+// document.body.appendChild(div)
 
 
 
