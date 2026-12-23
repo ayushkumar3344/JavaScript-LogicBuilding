@@ -53,6 +53,7 @@ const parent = document.querySelector('.parent');
 
 
 
+// DOM (Document Object Model) --> 
 
 
 
