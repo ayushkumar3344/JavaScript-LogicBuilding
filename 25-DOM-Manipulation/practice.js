@@ -403,8 +403,28 @@
 // 4. Font Size Controller
 // Create two buttons to increase and decrease paragraph font size.
 // Sol :
+// const text = document.querySelector('.para'),
+//       increase = document.querySelector('.increase'),
+//       decrease = document.querySelector('.decrease');
 
+// let fontSize = 16;
 
+// increase.addEventListener('click', () => {
+//     fontSize += 2
+//     text.style.fontSize = `${fontSize}px`
+// })
+
+// decrease.addEventListener('click', () => {
+//     if(fontSize > 8){
+//         fontSize -= 2
+//         text.style.fontSize = `${fontSize}px`
+//     }
+// })
+      
+
+// 5. Dark Mode
+// Create a button to toggle between light and dark themes.
+// Sol :
 
 
 
