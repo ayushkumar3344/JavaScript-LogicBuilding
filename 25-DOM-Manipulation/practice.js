@@ -334,9 +334,59 @@
 
 
 
+// ------------------------------------------------------------------------------->
+// #Problem Solving Examples ::
 
 
+// Level 1: Basic DOM Manipulation (1–10)
 
+
+// 1. Change Heading
+// Create a button that changes the heading text when clicked.
+// Sol :
+// const button = document.querySelector('.changeText');
+// let heading = document.querySelector('#heading');
+
+// button.addEventListener("click", () => {
+//     heading.textContent= "JavaScript Approved"
+// })
+
+
+// 2. Background Changer
+// Create 4 buttons to change the webpage background color.
+// Sol :
+// const red = document.querySelector('.red'),
+//       blue = document.querySelector('.blue'),
+//       orange = document.querySelector('.orange'),
+//       purple = document.querySelector('.purple'),
+//       body = document.querySelector('body');
+
+// red.addEventListener('click', (e) => {
+//     body.style.backgroundColor = "red";
+// })
+
+// blue.addEventListener('click', (e) => {
+//     body.style.backgroundColor = "blue";
+// })
+
+// orange.addEventListener('click', (e) => {
+//     body.style.backgroundColor = "orange";
+// })
+
+// purple.addEventListener('click', (e) => {
+//     body.style.backgroundColor = "purple";
+// })
+      
+
+// With Logic Implementation -->
+
+// const buttons = document.querySelectorAll('.color');
+
+// buttons.forEach( (button) => {
+//     button.addEventListener('click', (e) => {
+//         document.body.style.backgroundColor = e.target.textContent
+//     })
+// } )
 
 
 
