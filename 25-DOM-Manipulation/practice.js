@@ -457,8 +457,16 @@
 // })
       
 
-
-
+// 7. Text Color Changer
+// Change the text color when a user clicks a button.
+// Sol :
+// const heading = document.querySelector('.heading'),
+//       btn = document.querySelector('.btn');
+      
+// btn.addEventListener('click', () => {
+//     heading.classList.toggle('changeColor')
+// })
+      
 
 
 
