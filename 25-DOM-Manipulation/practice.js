@@ -433,8 +433,29 @@
 // })
 
 
+// 6. Image Switcher
+// Create 3 buttons to switch between 3 different images.
+// Sol :
+// const btn = document.querySelectorAll('.btn'),
+//       imgTag = document.querySelector('img');
 
 
+// btn.forEach( (pic) => {
+//     pic.addEventListener('click', (e) => {
+        
+//         if(e.target.textContent === "Dog"){
+//             imgTag.setAttribute('src','https://images.unsplash.com/photo-1561037404-61cd46aa615b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')
+//         } else if(e.target.textContent === "Snake"){
+//             imgTag.setAttribute('src','https://plus.unsplash.com/premium_photo-1661854791838-6997f74a678c?q=80&w=1469&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')
+//         } else if(e.target.textContent === "Tiger"){
+//             imgTag.setAttribute('src','https://images.unsplash.com/photo-1780844136504-1bb733f674ea?q=80&w=1425&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')
+//         } else {
+//             imgTag.setAttribute('src','https://plus.unsplash.com/premium_photo-1792009796079-f78b9716e482?q=80&w=1412&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')
+//         }
+
+//     })
+// })
+      
 
 
 
