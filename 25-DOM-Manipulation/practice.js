@@ -425,7 +425,12 @@
 // 5. Dark Mode
 // Create a button to toggle between light and dark themes.
 // Sol :
+// const toggleBtn = document.querySelector('#btn'),
+//       body = document.querySelector('body');
 
+// toggleBtn.addEventListener('click', () => {
+//     body.classList.toggle('light')
+// })
 
 
 
