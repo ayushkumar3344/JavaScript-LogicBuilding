@@ -389,10 +389,20 @@
 // } )
 
 
+// 3. Show & Hide Text
+// Create a button that hides and displays a paragraph.
+// Sol :
+// const para = document.querySelector('.para'),
+//       toggleBtn = document.querySelector('.toggler');
 
+// toggleBtn.addEventListener('click', () => {
+//     para.classList.toggle('hide');
+// })
+      
 
-
-
+// 4. Font Size Controller
+// Create two buttons to increase and decrease paragraph font size.
+// Sol :
 
 
 
