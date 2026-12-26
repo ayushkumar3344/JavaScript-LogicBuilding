@@ -499,8 +499,16 @@
 // })
       
 
+// 10. Live Input Preview
+// Display the input field's text inside a paragraph in real time.
+// Sol :
+// const username = document.querySelector("#username");
+// const preview = document.querySelector("#preview");
 
-
+// username.addEventListener("input", () => {
+//   preview.textContent = username.value || "Your name will appear here";
+// });
+      
 
 
 
