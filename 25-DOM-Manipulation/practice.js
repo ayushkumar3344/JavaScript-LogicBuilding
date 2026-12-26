@@ -479,11 +479,25 @@
 // })
       
 
-
 // 9. Password Visibility
 // Create a password field with a show/hide password button.
 // Sol :
+// const passField = document.querySelector('#passwordField'),
+//       btn = document.querySelector('.btn');
+      
 
+// btn.addEventListener('click', () => {
+
+//     if(passField.type === "password"){
+//         passField.type = "text"
+//         btn.textContent = "Hide"
+//     } else{
+//         passField.type = "password"
+//         btn.textContent = "Show"
+//     }
+
+// })
+      
 
 
 
