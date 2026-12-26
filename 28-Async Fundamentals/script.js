@@ -2,7 +2,7 @@
 // ------------------------>
 
 
-
+// ------------------------------>
 // setTimeout() Method :
 
 // --->
@@ -32,12 +32,29 @@
 
 
 
+// ------------------------------>
+// setInterval() Method :
 
+// // 1. Use 'let' so the interval ID can be updated later
+// let intervalId = null;
 
+// const sayTime = (str) => {
+//     console.log(str, Date.now());
+// }
 
+// // 2. Start Button
+// document.querySelector('#start').addEventListener('click', () => {
+//   // Check if an interval is already running to prevent multiple timers stacking up
+//   if (!intervalId) {
+//     intervalId = setInterval(sayTime, 1000, "Hello");
+//   }
+// });
 
-
-
+// // 3. Stop Button
+// document.querySelector('#stop').addEventListener('click', () => {
+//   clearInterval(intervalId);
+//   intervalId = null; // Reset to null so the Start button works again
+// });
 
 
 
