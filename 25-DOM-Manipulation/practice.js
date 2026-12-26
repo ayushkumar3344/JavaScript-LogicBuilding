@@ -545,8 +545,39 @@
 // })
       
 
+// 12. Like Button
+// Increase the like count every time the user clicks the button.
+// Sol :
+// const number = document.querySelector('.myNum'),
+//       btn = document.querySelector('.likeBtn');
+    
+// let newNum = 0      
 
+// btn.addEventListener('click', () => {
+//     newNum++;
+//     number.textContent = `${newNum}`;
+// })
+      
+// ----> AI Suggested ----->
+// let likes = 0;
+// let isLiked = false;
 
+// const likeBtn = document.querySelector("#likeBtn");
+// const likesOutput = document.querySelector("#likes");
+
+// likeBtn.addEventListener("click", () => {
+//   if (isLiked) {
+//     likes--;
+//     isLiked = false;
+//     likeBtn.textContent = "🤍 Like";
+//   } else {
+//     likes++;
+//     isLiked = true;
+//     likeBtn.textContent = "❤️ Liked";
+//   }
+
+//   likesOutput.textContent = likes;
+// });
 
 
 
