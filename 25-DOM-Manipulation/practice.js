@@ -516,7 +516,34 @@
 // --------------------------------->
 
 
+// 11. Simple Counter
+// Create increment, decrement and reset buttons.
+// Sol :
+// const myNum = document.querySelector('.myNum'),
+//       increment = document.querySelector('.increment'),
+//       decrement = document.querySelector('.decrement'),
+//       reset = document.querySelector('.reset');
+      
 
+// let num = 0;
+
+// myNum.textContent = `${num}`;
+
+// increment.addEventListener('click',(e) => {
+//     num += 1;
+//     myNum.textContent = `${num}`;
+// })
+
+// decrement.addEventListener('click',(e) => {
+//     num -= 1;
+//     myNum.textContent = `${num}`;
+// })
+
+// reset.addEventListener('click',(e) => {
+//     num = 0;
+//     myNum.textContent = `${num}`
+// })
+      
 
 
 
