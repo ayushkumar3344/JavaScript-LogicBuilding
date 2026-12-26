@@ -468,11 +468,21 @@
 // })
       
 
+// 8. Character Counter
+// Display the number of characters entered inside a textarea.
+// Sol :
+// const textArea = document.querySelector('#anytext'),
+//       displayLength = document.querySelector('.display');
+      
+// textArea.addEventListener('input',()=> {
+//     displayLength.textContent = textArea.value.length
+// })
+      
 
 
-
-
-
+// 9. Password Visibility
+// Create a password field with a show/hide password button.
+// Sol :
 
 
 
