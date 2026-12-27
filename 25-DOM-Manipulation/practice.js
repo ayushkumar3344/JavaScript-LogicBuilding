@@ -667,6 +667,118 @@
 // })
       
 
+// 16. Delete List Item
+// Add a delete button to every newly created list item.
+// Sol : 
+// const inputField = document.querySelector('#item'),
+//       btn = document.querySelector('.btn'),
+//       ul = document.querySelector('#list');
+      
+// btn.addEventListener('click', () => {
+
+//     let item = inputField.value
+    
+//     let li = document.createElement('li');
+//     let h3 = document.createElement('h3');
+//     let p = document.createElement('p');   
+//     li.appendChild(h3);
+//     li.appendChild(p);
+//     p.textContent = `❌`
+//     h3.textContent = `${item}`
+
+//     ul.appendChild(li);
+//     inputField.value = "";
+
+// })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
