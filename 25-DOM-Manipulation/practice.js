@@ -601,16 +601,50 @@
 // })
       
 
-
+// 14. Password Validator
+// Check whether a password contains at least 8 characters..
+// Sol :      
+// const usernameField = document.querySelector('.username'),
+//       emailField = document.querySelector('.email'),
+//       passField = document.querySelector('.password'),
+//       submitBtn = document.querySelector('.btn'),
+//       formSection = document.querySelector('form');
       
-      
-
-      
 
 
+// formSection.addEventListener('submit', (e) => {
+//     e.preventDefault();
 
+//    submitBtn.addEventListener("click", () => {
+//      if (passField.value.length < 8) {
+//        alert('Your password is weak and less than eight digit');
+//      } else if (
+//        usernameField.value <= 0 &&
+//        emailField.value <= 0 &&
+//        passField.value <= 0
+//      ) {
+//        alert("Every input Field is Empty");
+//      } else {
+//        console.log("Form Submitted Successfully");
+//      }
+//    });
 
+// })        
 
+// const password = document.querySelector("#password");
+// const message = document.querySelector("#message");
+
+// password.addEventListener("input", () => {
+//   const value = password.value;
+
+//   if (value.length === 0) {
+//     message.textContent = "";
+//   } else if (value.length < 8) {
+//     message.textContent = "Weak Password";
+//   } else {
+//     message.textContent = "Strong Password";
+//   }
+// });
 
 
 
