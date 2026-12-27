@@ -18,6 +18,16 @@
 
 
 
+// // ---------> Second way to create and run promises
+
+// new Promise((resolve,reject) => {
+//     setTimeout(() => {
+//         console.log('Flipkart parsel Delivered');
+//         resolve()
+//     },1000)
+// }).then(() => {
+//     console.log("Payment Complete");
+// })
 
 
 
