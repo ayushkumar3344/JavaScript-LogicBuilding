@@ -580,10 +580,9 @@
 // });
 
 
-
-
-
-
+// 13. Form Validation
+// Check whether name, email and password fields are empty.
+// Sol :
 
 
 
