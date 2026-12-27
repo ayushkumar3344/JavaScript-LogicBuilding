@@ -7,78 +7,54 @@
 
     <style>
 
-        .bg-black{
-            background-color: #212121;
-            color: white;
-        }
-
-        #box{
-            border: 2px solid white;
-            padding: 20px;
-            border-radius: 5px;
-            background-color: rgba(128, 128, 128, 0.35);
-        }
 
         button{
             padding: 10px 15px;
             border-radius: 10px;
             font-size: 15px;
             cursor: pointer;
+            background-color: orange;
+            border-radius: 20px;
         }
 
         button:hover{
             background-color: rgb(197, 194, 194);
         }
 
-        #textAny{
-            resize: none;
-            height: 200px;
-            width: 500px;
-            border-radius: 10px;
-            padding: 20px;
-            font-size: 20px;
-            border: none;
-            outline: none;
-        }
-
-        #form-section{
-            display: flex;
-            flex-direction: column;
-            width: fit-content;
-            gap: 10px;
+        .box{
             border: 2px solid white;
-            padding: 20px;
-            border-radius: 5px;
+            padding: 20px;     
+            background-color: rgb(128, 128, 128);
         }
 
         input{
             padding: 10px 20px;
-            border-radius: 10px;
+            border-radius: 20px;
             border: none;
             outline: none;
         }
+
+
+
        
 
     </style>
 
 </head>
-<body class="bg-black">
+<body style="background-color: black; color: white;">
 
 
 
-    <div id="box">
+        <div class="box">
+            <input type="text" id="item" placeholder="enter item..">
+            <button class="btn">Add Item</button>
+        </div>
 
-        <h1>Student Form :</h1>
+        <ul id="list">
+            <li>Apple</li>
+        </ul>
 
-        <form id="form-section">
-            <input type="text" placeholder="enter username" class="username">
-            <input type="email" placeholder="enter emailID" class="email">
-            <input type="password" placeholder="enter password" class="password">
-            <button class="btn">Submit</button>
-        </form>
-
-       
-    </div>
+    
 
 
 

@@ -647,8 +647,25 @@
 // });
 
 
+// 15. Dynamic List
+// Add user-entered items to an unordered list.
+// Sol :  
+// const inputField = document.querySelector('#item'),
+//       btn = document.querySelector('.btn'),
+//       ul = document.querySelector('#list');
+      
+// btn.addEventListener('click', () => {
 
+//     let item = inputField.value
+    
+//     let li = document.createElement('li');
+//     li.textContent = `${item}`
 
+//     ul.appendChild(li);
+//     inputField.value = "";
+
+// })
+      
 
 
 
