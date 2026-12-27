@@ -22,7 +22,8 @@
         button{
             padding: 10px 15px;
             border-radius: 10px;
-            font-size: 50px;
+            font-size: 15px;
+            cursor: pointer;
         }
 
         button:hover{
@@ -40,7 +41,22 @@
             outline: none;
         }
 
-        
+        #form-section{
+            display: flex;
+            flex-direction: column;
+            width: fit-content;
+            gap: 10px;
+            border: 2px solid white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        input{
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+        }
        
 
     </style>
@@ -52,8 +68,15 @@
 
     <div id="box">
 
-        <button id="likeBtn">🤍 Like</button>
-        <h3>Likes: <span id="likes">0</span></h3>
+        <h1>Student Form :</h1>
+
+        <form id="form-section">
+            <input type="text" placeholder="enter username" class="username">
+            <input type="email" placeholder="enter emailID" class="email">
+            <input type="password" placeholder="enter password" class="password">
+            <button class="btn">Submit</button>
+        </form>
+
        
     </div>
 

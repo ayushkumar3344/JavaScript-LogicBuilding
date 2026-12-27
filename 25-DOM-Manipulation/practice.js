@@ -583,7 +583,29 @@
 // 13. Form Validation
 // Check whether name, email and password fields are empty.
 // Sol :
+// const usernameField = document.querySelector('.username'),
+//       emailField = document.querySelector('.email'),
+//       passField = document.querySelector('.password'),
+//       submitBtn = document.querySelector('.btn'),
+//       formSection = document.querySelector('form');
 
+// formSection.addEventListener('submit', (e) => {
+//     e.preventDefault();
+
+//     submitBtn.addEventListener('click', () => {
+//         if(usernameField.value <= 0 && emailField.value <= 0 && passField.value <= 0){
+//             alert('Every input Field is Empty')
+//         }
+//     })
+    
+// })
+      
+
+
+      
+      
+
+      
 
 
 
