@@ -31,9 +31,17 @@
 
 
 
+// // ---------> Third way to create and run promises
 
+// const promiseThree = new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//         resolve({userName : "Rohit kumar Yadav", emailID : "kumarayush8117@gmail.com"})
+//     },1000)
+// })
 
-
+// promiseThree.then((user) => {
+//     console.log(user);
+// })
 
 
 
