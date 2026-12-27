@@ -45,12 +45,34 @@
 
 
 
+// // ---------> Fourth way to create and run promises
 
 
+// const promiseFour = new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//         let error = true;
+//         if(!error){
+//             resolve({userName : "Gopal Yadav", age : 32, isMarried : true,})
+//         } else{
+//             reject('ERROR : Something went wrong.')
+//         }
+//     },1000)
+// })
+
+// promiseFour.then((user) => {
+//     console.log(user);
+//     return user.userName
+// }).then((userName) => {
+//     console.log("Username is :", userName);
+// }).catch((someError) => {
+//     console.log(someError);
+// }).finally(() => {
+//     console.log('The promise is either Resolved or Rejected');
+// })
 
 
-
-
+// Here i uerstand about how  :
+// .then(), .catch() & .finally() use or works in Promises In JavaScript.
 
 
 
