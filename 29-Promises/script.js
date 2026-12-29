@@ -50,7 +50,7 @@
 
 // const promiseFour = new Promise((resolve, reject) => {
 //     setTimeout(() => {
-//         let error = true;
+//         let error = false;
 //         if(!error){
 //             resolve({userName : "Gopal Yadav", age : 32, isMarried : true,})
 //         } else{
