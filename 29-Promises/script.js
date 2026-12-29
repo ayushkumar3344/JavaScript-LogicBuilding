@@ -1,5 +1,8 @@
 // Promises in JavaScript ::
 
+// API LINK - https://api.github.com/users/ayushkumar3344
+
+
 
 // ---------> First way to create and run promises 
 // const promiseOne = new Promise((resolve, reject) => {
@@ -103,11 +106,25 @@
 // consumePromiseFive();
 
 
+// Solve Problem Of API Problem ::
+// ------>
+
+// const consumedApiData = async () => {
+
+//     try {
+        
+//         const response = await fetch('https://api.github.com/users/ayushkumar3344');
+//         const data = await response.json();
+//         console.log(data);
+
+//     } catch (error) {
+//         console.log("E :", "Something Went Wrong...");
+//     }
+
+// }
 
 
-
-
-
+// consumedApiData()
 
 
 
