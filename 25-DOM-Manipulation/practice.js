@@ -692,8 +692,24 @@
 // })
 
 
+// 17. Select All Checkbox
+// Select or deselect all checkboxes using one main checkbox.
+// Sol : 
+// const selectAll = document.querySelector("#selectAll");
+// const items = document.querySelectorAll(".item");
 
+// selectAll.addEventListener("change", () => {
+//   items.forEach((item) => {
+//     item.checked = selectAll.checked;
+//   });
+// });
 
+// items.forEach((item) => {
+//   item.addEventListener("change", () => {
+//     selectAll.checked = [...items].every((item) => item.checked);
+//   });
+// });
+    
 
 
 
