@@ -106,7 +106,7 @@
 // consumePromiseFive();
 
 
-// Solve Problem Of API Problem ::
+// Solve Problem using Async/Await form API Problem ::
 // ------>
 
 // const consumedApiData = async () => {
@@ -127,6 +127,23 @@
 // consumedApiData()
 
 
+
+// Solve Problem using Async/Await form API Problem ::
+// ------>
+
+// fetch('https://api.github.com/users/ayushkumar3344')
+// .then((response) => {
+//     return response.json();
+// })
+// .then((data) => {
+//     console.log(data);
+// })
+// .catch((anyError) => {
+//     console.log('Error : something went wrong - try next time');
+// })
+// .finally(() => {
+//     console.log('So Finally i Receive a result');
+// })
 
 
 
