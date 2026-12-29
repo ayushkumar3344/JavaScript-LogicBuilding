@@ -77,13 +77,30 @@
 
 
 
+// // ---------> Fifth way to create and run promises
 
 
+// const promiseFive = new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//         let error = true;
+//         if(!error){
+//             resolve({userName : "JavaScript", password : 'ayush@176076'})
+//         } else{
+//             reject('ERROR : Js went wrong.')
+//         }
+//     },1000)
+// })
 
+// const consumePromiseFive = async () => {
+//     try {
+//         const response = await promiseFive;
+//         console.log("Response is :", response);
+//     } catch (error) {
+//         console.log("Error is :", error);
+//     }
+// }
 
-
-
-
+// consumePromiseFive();
 
 
 
