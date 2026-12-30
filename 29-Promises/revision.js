@@ -122,9 +122,24 @@
 
 
 
+// Thind Way :: (async or await)
+// ---->
 
 
-
+// fetch('https://api.github.com/users/ayushkumar3344')
+// .then((response) => {
+//     // console.log(response);
+//     return response.json();
+// })
+// .then((data) => {
+//     console.log(data);
+// })
+// .catch((error) => {
+//     console.log('Error : something went wrong (Try next time)');
+// })
+// .finally(() => {
+//     console.log("So here is a result now");
+// })
 
 
 
