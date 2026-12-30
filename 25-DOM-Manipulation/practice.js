@@ -711,7 +711,15 @@
 // });
     
 
+// 18. Character Limit
+// Allow only 100 characters and display remaining characters.
+// Sol :
+// const message = document.querySelector("#message");
+// const remaining = document.querySelector("#remaining");
 
+// message.addEventListener("input", () => {
+//   remaining.textContent = 100 - message.value.length;
+// });
 
 
 

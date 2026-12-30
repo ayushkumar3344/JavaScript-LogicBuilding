@@ -125,6 +125,8 @@
 
 
 
+
+
 // const paretEl = document.querySelector('.language');
 // console.log(paretEl.children);
 // paretEl.children[2].style.backgroundColor = "Purple";
