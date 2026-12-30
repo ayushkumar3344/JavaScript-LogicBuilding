@@ -722,6 +722,43 @@
 // });
 
 
+// 19. Search Filter
+// Filter a list of names according to the user's search input.
+// Sol : 
+
+// const names = [
+//   "Ayush",
+//   "Rahul",
+//   "Aman",
+//   "Rohit",
+//   "Priya",
+//   "Ankit"
+// ];
+
+// const search = document.querySelector("#search");
+// const namesList = document.querySelector("#namesList");
+
+// function displayNames(data) {
+//   namesList.innerHTML = "";
+
+//   data.forEach((name) => {
+//     const li = document.createElement("li");
+//     li.textContent = name;
+//     namesList.append(li);
+//   });
+// }
+
+// displayNames(names);
+
+// search.addEventListener("input", () => {
+//   const value = search.value.toLowerCase();
+
+//   const filteredNames = names.filter((name) =>
+//     name.toLowerCase().includes(value)
+//   );
+
+//   displayNames(filteredNames);
+// });
 
 
 
