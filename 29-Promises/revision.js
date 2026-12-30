@@ -66,6 +66,41 @@
 
 
 
+// ---------> Revision Start :: (PROMISES) 
+
+
+// First Way ::
+// ---->
+
+// const promiseOne = new Promise((resolve, reject) => {
+//     let error = true;
+//     if(!error){
+//         resolve({userName : 'Rohit Thakur',
+//             age : 24,
+//             courseName : 'Masters in Computer Application',
+//             state : 'Himachal Pradesh',
+//             })
+//     }else {
+//         reject('ERROR : same issue found (Sorry)');
+//     }
+// })
+// .then((user) => {
+//     console.log(user);
+//     return `My Name is ${user.userName} & his Age is ${user.age} and i am from ${user.state}`
+// })
+// .then((userData) => {
+//     console.log(userData);
+// })
+// .catch((error) => {
+//     console.log(error);
+// })
+// .finally(() => {
+//     console.log('So Finally I received a result');
+// })
+
+
+
+
 
 
 
