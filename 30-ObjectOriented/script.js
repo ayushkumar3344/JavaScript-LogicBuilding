@@ -20,19 +20,19 @@
 // const myDate = new Date() // same defination 
 
 
-function User(username, age, state, coursename) {
-    this.username = username,
-    this.age = age,
-    this.state = state,
-    this.coursename = coursename
+// function User(username, age, state, coursename) {
+//     this.username = username,
+//     this.age = age,
+//     this.state = state,
+//     this.coursename = coursename
 
-    return this
-}
+//     return this
+// }
 
-const userOne = new User('Ayush Kumar', 22, "Bangluru", "Masters in Computer application (MCA)");
-const userTwo = new User('Shiwali Mehta', 27, "Himachal Pradesh", "Bechelors in Arts");
-console.log(userOne);
-console.log(userTwo);
+// const userOne = new User('Ayush Kumar', 22, "Bangluru", "Masters in Computer application (MCA)");
+// const userTwo = new User('Shiwali Mehta', 27, "Himachal Pradesh", "Bechelors in Arts");
+// console.log(userOne);
+// console.log(userTwo);
 
 
 
