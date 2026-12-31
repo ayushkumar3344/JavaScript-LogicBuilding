@@ -27,12 +27,42 @@
 
 
 
+// --------------------------------------------------> 2st Explanation
+
+// class User {
+
+//     constructor(username){
+//         this.username = username;
+//     }
+
+//     logMe(){
+//         console.log(`Username is ${this.username}`);
+//     }
+
+// }
 
 
+// class teacher extends User {
+
+//     constructor(username, email, age){
+//         super(username);
+//         this.email = email;
+//         this.age = age;
+//     }
+
+//     addCourse(){
+//         return `A Course was added by ${this.username}`
+//     }
+
+// }
 
 
+// const userOne = new teacher("Gourav Mishra", 'heragoourav@44gmail.com', 35);
+// // console.log(userOne.addCourse());
+// const userTwo = new User('Sneha Mehra');
+// console.log(userTwo.logMe());
 
-
+// console.log(userOne instanceof User);
 
 
 
