@@ -144,8 +144,26 @@
 
 
 
+// ------->
 
-
+const promiseOne = new Promise((resolve, reject) => {
+    resolve({
+        username : 'Ayush Kumar',
+        age : 24,
+        emailId : 'kumarayush8117@gmail.com',
+        course : 'Masters in Computer Application',
+        state : 'Himachal Pradesh',
+    })
+}).then((user) => {
+    console.log(user);
+    return `My name is ${user.username} and i am ${user.age} old and my email id is ${user.emailId} and my course is ${user.course} and i am from ${user.state}.`
+}).then((data) => {
+    console.log(data);
+}).catch((error) => {
+    console.log("Something -- Went wrong (Try Again nect time)");
+}).finally(() => {
+    console.log('Finally we got some output.');
+})
 
 
 
