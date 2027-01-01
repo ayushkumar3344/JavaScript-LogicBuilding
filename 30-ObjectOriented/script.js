@@ -61,12 +61,35 @@
 
 
 
+// ------------------------------------------------------------------------------------------->
+// ------------------------------------------------------------------------------------------->
+
+// Lexical Scope And Closing In Javascript ::
+// ------------------------------->>
+
+// document.getElementById('orange').addEventListener('click', () => {
+//     document.querySelector('body').style.backgroundColor = "Orange"
+// })
+// document.getElementById('green').addEventListener('click', () => {
+//     document.querySelector('body').style.backgroundColor = "green"
+// })
 
 
 
 
+// ------------------------------?>
+// ------------------------------?>
+// document.querySelector('#orange').addEventListener('click', clickHandler('orange'));
+// document.querySelector('#green').addEventListener('click', clickHandler('green'));
 
 
+// function clickHandler(color){
+//     // document.querySelector('body').style.backgroundColor = `${color}`
+
+//     return function(){
+//         document.querySelector('body').style.backgroundColor = `${color}`
+//     }
+// }
 
 
 
