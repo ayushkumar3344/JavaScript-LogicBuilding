@@ -1,6 +1,7 @@
 //  Revised about classes ::
 
 
+// ----------------------------------------------------------------------------->
 // class Parent {
 
 //     constructor(fatherName, MotherName, state, village){
@@ -46,6 +47,38 @@
 
 
 
+// ------------------------------------------------------------------------------>
+
+// class User{
+
+//     constructor(username, emailID, state, password){
+//         this.username = username;
+//         this.emailID = emailID;
+//         this.state = state;
+//         this.password = password;
+
+//         return this;
+//     }
+
+//     encryptPassword(){
+//         return `${this.password}boucer#123`
+//     }
+
+//     convertLarge(){
+//         return `Username is ${this.username.toUpperCase()}`
+//     }
+
+//     static createId(){
+//         return `User ID is : 83475`
+//     }
+
+// }
+
+// const userOne = new User('Mohit Sharma', 'mohit@gmail.com', 'Madhya Pradesh', 4958);
+// console.log(userOne);
+// console.log(userOne.encryptPassword());
+// console.log(userOne.convertLarge());
+// console.log(userOne.createId()); // Important : here i doesn't access user ID 
 
 
 
