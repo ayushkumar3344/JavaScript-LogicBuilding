@@ -36,6 +36,29 @@
 
 
 
+// ------------------------------------------------------------------------------------------->
+// ------------------------------------------------------------------------------------------->
+
+
+// ## Getter & Shetter and Stack Overflow in javacsript.
+
+// class User {
+
+//     constructor(username, email, password){
+//         this.username = username;
+//         this.email = email;
+//         this.password = password;
+//     }
+
+// }
+
+// const userOne = new User('Mohit Chouhan', 'mohit@843gmail.com','mohit#9592');
+// console.log(userOne);
+// console.log(userOne.email);
+
+
+
+
 
 
 
